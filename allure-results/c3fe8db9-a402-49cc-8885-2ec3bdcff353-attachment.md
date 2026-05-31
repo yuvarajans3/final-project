@@ -1,0 +1,1281 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: scenario3.spec.ts >> Scenario 3 - Hotel Room Selector >> Test Case 1 - Navigate, Open Room Selector and Verify Adult Label
+- Location: tests\scenario3.spec.ts:10:7
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+```
+Error: page.goto: Test timeout of 30000ms exceeded.
+Call log:
+  - navigating to "https://www.easemytrip.com/hotels/", waiting until "load"
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e5]:
+      - link "easemytrip.com" [ref=e7] [cursor=pointer]:
+        - /url: /
+      - list [ref=e11]:
+        - listitem [ref=e12]:
+          - link "FLIGHT" [ref=e13] [cursor=pointer]:
+            - /url: /flights.html
+            - generic [ref=e15]: FLIGHT
+        - listitem [ref=e16]:
+          - link "HOTELS" [ref=e17] [cursor=pointer]:
+            - /url: /hotels/
+            - generic [ref=e19]: HOTELS
+        - listitem [ref=e20]:
+          - link "TRAINS" [ref=e21] [cursor=pointer]:
+            - /url: /railways/
+            - generic [ref=e23]: TRAINS
+        - listitem [ref=e24]:
+          - link "BUS" [ref=e25] [cursor=pointer]:
+            - /url: /bus/
+            - generic [ref=e27]: BUS
+        - listitem [ref=e28]:
+          - link "HOLIDAYS" [ref=e29] [cursor=pointer]:
+            - /url: /holidays/
+            - generic [ref=e31]: HOLIDAYS
+        - listitem [ref=e32]:
+          - link "CABS" [ref=e33] [cursor=pointer]:
+            - /url: /cabs/
+            - generic [ref=e35]: CABS
+        - listitem [ref=e36]:
+          - link "Activities" [ref=e37] [cursor=pointer]:
+            - /url: /activities/
+            - generic [ref=e39]: Activities
+        - listitem [ref=e40]:
+          - link "Visa" [ref=e41] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/visa-booking/
+            - generic [ref=e43]: Visa
+        - listitem [ref=e44] [cursor=pointer]:
+          - generic [ref=e47]: More
+          - generic:
+            - link "Monuments Majestic Monuments of India" [ref=e48]:
+              - /url: https://www.easemytrip.com/monuments/
+              - generic [ref=e50]:
+                - generic [ref=e51]: Monuments
+                - generic [ref=e52]: Majestic Monuments of India
+            - link "EaseMyTrip Cards Apply now to get Rewards" [ref=e53]:
+              - /url: https://www.emtcards.in/
+              - generic [ref=e55]:
+                - generic [ref=e56]: EaseMyTrip Cards
+                - generic [ref=e57]: Apply now to get Rewards
+            - link "EasyEloped For Romantic Getaways" [ref=e58]:
+              - /url: https://www.easyeloped.com/
+              - generic [ref=e60]:
+                - generic [ref=e61]: EasyEloped
+                - generic [ref=e62]: For Romantic Getaways
+            - link "EasyDarshan Spiritual Tours in India" [ref=e63]:
+              - /url: https://www.easydarshan.com/
+              - generic [ref=e65]:
+                - generic [ref=e66]: EasyDarshan
+                - generic [ref=e67]: Spiritual Tours in India
+            - link "Badrinath For Divine Blessings" [ref=e68]:
+              - /url: https://www.badrinath.com/
+              - generic [ref=e70]:
+                - generic [ref=e71]: Badrinath
+                - generic [ref=e72]: For Divine Blessings
+            - link "Airport Experience Enjoy airport service" [ref=e73]:
+              - /url: https://www.easemytrip.com/airport-experience.html
+              - generic [ref=e75]:
+                - generic [ref=e76]: Airport Experience
+                - generic [ref=e77]: Enjoy airport service
+            - link "Gift Card Buy giftcards here" [ref=e78]:
+              - /url: https://www.easemytrip.com/giftcard/
+              - generic [ref=e80]:
+                - generic [ref=e81]: Gift Card
+                - generic [ref=e82]: Buy giftcards here
+            - link "EaseMy Check Best latest offers" [ref=e83]:
+              - /url: https://www.easemytrip.com/deals.html
+              - generic [ref=e85]:
+                - generic [ref=e86]: EaseMy
+                - generic [ref=e87]: Check Best latest offers
+      - generic [ref=e88]:
+        - generic [ref=e89]:
+          - generic [ref=e91] [cursor=pointer]:
+            - generic [ref=e93]: Customer Service
+            - generic:
+              - generic [ref=e97]:
+                - generic [ref=e98]: Call Support
+                - generic [ref=e99]: "Tel : 011 - 43131313, 43030303"
+              - link "Mail Support Care@easemytrip.com" [ref=e100]:
+                - /url: mailto:care@easemytrip.com
+                - generic [ref=e102]:
+                  - generic [ref=e103]: Mail Support
+                  - generic [ref=e104]: Care@easemytrip.com
+          - generic [ref=e106] [cursor=pointer]:
+            - img "Flag" [ref=e108]
+            - generic [ref=e109]: India
+          - img "Toggle contrast mode" [ref=e113] [cursor=pointer]
+        - generic [ref=e114] [cursor=pointer]:
+          - generic [ref=e115]: Login or Signup
+          - generic:
+            - generic [ref=e118]:
+              - generic [ref=e119]: Customer Login
+              - generic [ref=e120]: Login & check bookings
+            - link "Corporate Travel Login corporate account" [ref=e121]:
+              - /url: /corporate/
+              - generic [ref=e123]:
+                - generic [ref=e124]: Corporate Travel
+                - generic [ref=e125]: Login corporate account
+            - link "Agent Login Login your agent account" [ref=e126]:
+              - /url: /agents/
+              - generic [ref=e128]:
+                - generic [ref=e129]: Agent Login
+                - generic [ref=e130]: Login your agent account
+            - link "My Booking Manage your bookings here" [ref=e131]:
+              - /url: https://mybookings.easemytrip.com/
+              - generic [ref=e133]:
+                - generic [ref=e134]: My Booking
+                - generic [ref=e135]: Manage your bookings here
+    - navigation [ref=e136]:
+      - generic [ref=e138] [cursor=pointer]: ✖
+      - list [ref=e140]
+  - generic [ref=e142]:
+    - heading "Same hotel, Cheapest price. Guaranteed!" [level=1] [ref=e143]
+    - generic [ref=e145]:
+      - generic [ref=e147] [cursor=pointer]:
+        - text: Enter City Name, Location, or Specific hotel
+        - generic:
+          - list
+        - generic [ref=e149]:
+          - generic [ref=e150]: Bangalore
+          - generic [ref=e151]: India
+      - generic [ref=e152] [cursor=pointer]:
+        - text: Check-In
+        - generic [ref=e154]:
+          - paragraph [ref=e155]: 19May'2026
+          - paragraph [ref=e156]: Tuesday
+      - generic [ref=e157] [cursor=pointer]:
+        - text: Check-Out
+        - generic [ref=e159]:
+          - paragraph [ref=e160]: 20May'2026
+          - paragraph [ref=e161]: Wednesday
+      - generic [ref=e162] [cursor=pointer]:
+        - text: Rooms & Guests
+        - paragraph [ref=e164]:
+          - generic [ref=e165]: 1 Room 2 Guests
+      - button "Search" [ref=e168] [cursor=pointer]
+    - generic [ref=e170] [cursor=pointer]:
+      - img "Deal Icon" [ref=e171]
+      - text: Last Minute Deals
+      - checkbox "Deal Icon Last Minute Deals" [ref=e172]
+    - generic [ref=e175] [cursor=pointer]:
+      - img "Lowest Price Guarantee Icon" [ref=e176]
+      - text: Lowest Price Guarantee
+      - checkbox "Lowest Price Guarantee Icon Lowest Price Guarantee" [ref=e177]
+    - link "List Your Hotel For Free" [ref=e179] [cursor=pointer]:
+      - /url: https://www.easemytrip.com/hotels/appinventry/index
+  - link "Banner" [ref=e183] [cursor=pointer]:
+    - /url: https://www.easemytrip.com/tourism/morocco/morocco.html?utm_source=tourism&utm_campaign=morocco
+    - img "Banner" [ref=e184]
+  - generic [ref=e185]:
+    - heading "Exclusive Offers" [level=2] [ref=e188]
+    - generic [ref=e190]:
+      - generic [ref=e191]:
+        - group "1 / 25" [ref=e192]:
+          - 'link "Mount Hotels Get Up to 40% OFF* on Mount Hotels Book Mount Hotels And Enjoy Up to 40% OFF* on Your Stays Valid till : 31st Jul, 2026" [ref=e193] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/mount-hotels/
+            - generic [ref=e194]:
+              - img "Mount Hotels" [ref=e195]
+              - generic [ref=e197]:
+                - generic [ref=e198]: Get Up to 40% OFF* on
+                - generic [ref=e199]: Mount Hotels
+            - generic [ref=e200]:
+              - generic [ref=e201]: Book Mount Hotels And Enjoy Up to 40% OFF* on Your Stays
+              - generic [ref=e203]: "Valid till : 31st Jul, 2026"
+        - group "2 / 25" [ref=e204]:
+          - 'link "Spree Hotels Get Up to 45% OFF on Spree Hotels Grab Amazing Offer On Hotel Like Never Before Valid till : 31st May, 2026 SPREE Copy Code" [ref=e205] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/spree-hotel/
+            - generic [ref=e206]:
+              - img "Spree Hotels" [ref=e207]
+              - generic [ref=e209]:
+                - generic [ref=e210]: Get Up to 45% OFF on
+                - generic [ref=e211]: Spree Hotels
+            - generic [ref=e212]:
+              - generic [ref=e213]: Grab Amazing Offer On Hotel Like Never Before
+              - generic [ref=e214]:
+                - generic [ref=e215]: "Valid till : 31st May, 2026"
+                - generic [ref=e217]:
+                  - generic [ref=e218]: SPREE
+                  - img "Copy Code" [ref=e220]
+        - group "3 / 25" [ref=e221]:
+          - 'link "Hotel Sonar Bangla Get Up to 35% OFF on Hotel Sonar Bangla Grab Up to 35% OFF* & Experience Rich Hospitality of Bengal Valid till : 31st Jul, 2026" [ref=e222] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/hotel-sonar-bangla/
+            - generic [ref=e223]:
+              - img "Hotel Sonar Bangla" [ref=e224]
+              - generic [ref=e226]:
+                - generic [ref=e227]: Get Up to 35% OFF on
+                - generic [ref=e228]: Hotel Sonar Bangla
+            - generic [ref=e229]:
+              - generic [ref=e230]: Grab Up to 35% OFF* & Experience Rich Hospitality of Bengal
+              - generic [ref=e232]: "Valid till : 31st Jul, 2026"
+        - group "4 / 25" [ref=e233]:
+          - 'link "on Hotel Bookings Grab Up to 60% OFF* on Hotel Bookings Enjoy Up to 60% OFF* on Hotel Bookings with EaseMyTrip Valid till : 30th Apr 2026 EMTHOTELS Copy Code" [ref=e234] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/emtstay.html
+            - generic [ref=e235]:
+              - img "on Hotel Bookings" [ref=e236]
+              - generic [ref=e238]:
+                - generic [ref=e239]: Grab Up to 60% OFF*
+                - generic [ref=e240]: on Hotel Bookings
+            - generic [ref=e241]:
+              - generic [ref=e242]: Enjoy Up to 60% OFF* on Hotel Bookings with EaseMyTrip
+              - generic [ref=e243]:
+                - generic [ref=e244]: "Valid till : 30th Apr 2026"
+                - generic [ref=e246]:
+                  - generic [ref=e247]: EMTHOTELS
+                  - img "Copy Code" [ref=e249]
+        - group "5 / 25" [ref=e250]:
+          - 'link "on First Hotel Bookings Incredible Discounts on First Hotel Bookings Register With Us Now & Enjoy Great Discounts on First Hotel Bookings Valid till : 30th Apr 2026 EMTFIRST Copy Code" [ref=e251] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/hotel-new-user.html
+            - generic [ref=e252]:
+              - img "on First Hotel Bookings" [ref=e253]
+              - generic [ref=e255]:
+                - generic [ref=e256]: Incredible Discounts
+                - generic [ref=e257]: on First Hotel Bookings
+            - generic [ref=e258]:
+              - generic [ref=e259]: Register With Us Now & Enjoy Great Discounts on First Hotel Bookings
+              - generic [ref=e260]:
+                - generic [ref=e261]: "Valid till : 30th Apr 2026"
+                - generic [ref=e263]:
+                  - generic [ref=e264]: EMTFIRST
+                  - img "Copy Code" [ref=e266]
+        - group "6 / 25" [ref=e267]:
+          - link "₹0 Payment Book Hotels With ₹0 Payment Book Your Favorite Hotels INR 0 with EaseMyTrip Book Now" [ref=e268] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/offers/book-now-pay-later.html
+            - generic [ref=e269]:
+              - img "₹0 Payment" [ref=e270]
+              - generic [ref=e272]:
+                - generic [ref=e273]: Book Hotels With
+                - generic [ref=e274]: ₹0 Payment
+            - generic [ref=e275]:
+              - generic [ref=e276]: Book Your Favorite Hotels INR 0 with EaseMyTrip
+              - generic [ref=e278]: Book Now
+        - group "7 / 25" [ref=e279]:
+          - link "Lowest Price Guarantee Introducing Lowest Price Guarantee Lowest Price Guarantee on Hotel Bookings Book Now" [ref=e280] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/deals/lowest-price-guarantee/
+            - generic [ref=e281]:
+              - img "Lowest Price Guarantee" [ref=e282]
+              - generic [ref=e284]:
+                - generic [ref=e285]: Introducing
+                - generic [ref=e286]: Lowest Price Guarantee
+            - generic [ref=e287]:
+              - generic [ref=e288]: Lowest Price Guarantee on Hotel Bookings
+              - generic [ref=e290]: Book Now
+        - group "8 / 25" [ref=e291]:
+          - 'link "Summit Hotels & Resorts Up to 35% OFF* on Summit Hotels & Resorts Enjoy Premium Stays With Up to 35% OFF* on Summit Hotels & Resorts Valid till : 30th June 2026" [ref=e292] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/summit-hotels/
+            - generic [ref=e293]:
+              - img "Summit Hotels & Resorts" [ref=e294]
+              - generic [ref=e296]:
+                - generic [ref=e297]: Up to 35% OFF* on
+                - generic [ref=e298]: Summit Hotels & Resorts
+            - generic [ref=e299]:
+              - generic [ref=e300]: Enjoy Premium Stays With Up to 35% OFF* on Summit Hotels & Resorts
+              - generic [ref=e302]: "Valid till : 30th June 2026"
+        - group "9 / 25" [ref=e303]:
+          - 'link "Apple Group Hotels Up to 30% OFF* on Apple Group Hotels Check in to Pure Comfort with Up to 30% OFF* at 7 Apple Group Hotels Valid till : 31st May 2026" [ref=e304] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/7-Apple-Hotels-Resorts/
+            - generic [ref=e305]:
+              - img "Apple Group Hotels" [ref=e306]
+              - generic [ref=e308]:
+                - generic [ref=e309]: Up to 30% OFF* on
+                - generic [ref=e310]: Apple Group Hotels
+            - generic [ref=e311]:
+              - generic [ref=e312]: Check in to Pure Comfort with Up to 30% OFF* at 7 Apple Group Hotels
+              - generic [ref=e314]: "Valid till : 31st May 2026"
+        - group "10 / 25" [ref=e315]:
+          - 'link "Sinclairs Hotels & Resorts Enjoy Up to 35% OFF* on Sinclairs Hotels & Resorts Book Sinclairs Hotels & Resorts And Enjoy Up to 35% OFF* on Your Stays Valid till: 30th Jun 2026" [ref=e316] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/sinclairs-hotels-resorts/
+            - generic [ref=e317]:
+              - img "Sinclairs Hotels & Resorts" [ref=e318]
+              - generic [ref=e320]:
+                - generic [ref=e321]: Enjoy Up to 35% OFF* on
+                - generic [ref=e322]: Sinclairs Hotels & Resorts
+            - generic [ref=e323]:
+              - generic [ref=e324]: Book Sinclairs Hotels & Resorts And Enjoy Up to 35% OFF* on Your Stays
+              - generic [ref=e326]: "Valid till: 30th Jun 2026"
+        - group "11 / 25" [ref=e327]:
+          - 'link "The Clarks Hotels & Resorts Enjoy Up to 25% OFF* on The Clarks Hotels & Resorts Book The Clarks Hotels & Resorts & Enjoy Up to 25% OFF* Valid till : 31st May 2026" [ref=e328] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/clarks-hotels/
+            - generic [ref=e329]:
+              - img "The Clarks Hotels & Resorts" [ref=e330]
+              - generic [ref=e332]:
+                - generic [ref=e333]: Enjoy Up to 25% OFF* on
+                - generic [ref=e334]: The Clarks Hotels & Resorts
+            - generic [ref=e335]:
+              - generic [ref=e336]: Book The Clarks Hotels & Resorts & Enjoy Up to 25% OFF*
+              - generic [ref=e338]: "Valid till : 31st May 2026"
+        - group "12 / 25" [ref=e339]:
+          - 'link "Voyage Hotels & Resorts Save Up to 40%* on Voyage Hotels & Resorts Unlock Up to 40% OFF* on Booking Voyage Hotels & Resorts Valid till : 30th Jun 2026" [ref=e340] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/voyage-hotels/
+            - generic [ref=e341]:
+              - img "Voyage Hotels & Resorts" [ref=e342]
+              - generic [ref=e344]:
+                - generic [ref=e345]: Save Up to 40%* on
+                - generic [ref=e346]: Voyage Hotels & Resorts
+            - generic [ref=e347]:
+              - generic [ref=e348]: Unlock Up to 40% OFF* on Booking Voyage Hotels & Resorts
+              - generic [ref=e350]: "Valid till : 30th Jun 2026"
+        - group "13 / 25" [ref=e351]:
+          - 'link "Sumi Yashshree Hotels & Resorts Up to 35% OFF* on Sumi Yashshree Hotels & Resorts Book Sumi Yashshree Hotels & Resorts And Enjoy Up to 35% OFF* on Your Stays Valid till : 31st Jul, 2026" [ref=e352] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/sumi-yashshree-hotels/
+            - generic [ref=e353]:
+              - img "Sumi Yashshree Hotels & Resorts" [ref=e354]
+              - generic [ref=e356]:
+                - generic [ref=e357]: Up to 35% OFF* on
+                - generic [ref=e358]: Sumi Yashshree Hotels & Resorts
+            - generic [ref=e359]:
+              - generic [ref=e360]: Book Sumi Yashshree Hotels & Resorts And Enjoy Up to 35% OFF* on Your Stays
+              - generic [ref=e362]: "Valid till : 31st Jul, 2026"
+        - group "14 / 25" [ref=e363]:
+          - 'link "Zone Hotels Get Up to 35% OFF* on Zone Hotels Grab Incredible Deals on Zone By The Park Hotels Valid till : 31st May, 2026" [ref=e364] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/zone-hotel/
+            - generic [ref=e365]:
+              - img "Zone Hotels" [ref=e366]
+              - generic [ref=e368]:
+                - generic [ref=e369]: Get Up to 35% OFF* on
+                - generic [ref=e370]: Zone Hotels
+            - generic [ref=e371]:
+              - generic [ref=e372]: Grab Incredible Deals on Zone By The Park Hotels
+              - generic [ref=e374]: "Valid till : 31st May, 2026"
+        - group "15 / 25" [ref=e375]:
+          - 'link "Amritara Hotels Get Up to 40% OFF* on Amritara Hotels Unlock Up to 40% OFF* on Booking Amritara Hotels & Resorts with EaseMyTrip Valid till : 31st May, 2026" [ref=e376] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/amritara-hotels/
+            - generic [ref=e377]:
+              - img "Amritara Hotels" [ref=e378]
+              - generic [ref=e380]:
+                - generic [ref=e381]: Get Up to 40% OFF* on
+                - generic [ref=e382]: Amritara Hotels
+            - generic [ref=e383]:
+              - generic [ref=e384]: Unlock Up to 40% OFF* on Booking Amritara Hotels & Resorts with EaseMyTrip
+              - generic [ref=e386]: "Valid till : 31st May, 2026"
+        - group "16 / 25" [ref=e387]:
+          - 'link "The Byke Hotels Get Up to 30% OFF* on The Byke Hotels Enjoy Massive Discount of Up to 30%* on The Byke Hotels & Resorts Valid till : 31st May, 2026" [ref=e388] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/the-byke-hotels/
+            - generic [ref=e389]:
+              - img "The Byke Hotels" [ref=e390]
+              - generic [ref=e392]:
+                - generic [ref=e393]: Get Up to 30% OFF* on
+                - generic [ref=e394]: The Byke Hotels
+            - generic [ref=e395]:
+              - generic [ref=e396]: Enjoy Massive Discount of Up to 30%* on The Byke Hotels & Resorts
+              - generic [ref=e398]: "Valid till : 31st May, 2026"
+        - group "17 / 25" [ref=e399]:
+          - 'link "Treehouse Hotels Get Up to 40% OFF* on Treehouse Hotels Enjoy Special discount of Up to 40%* on Treehouse Hotels Valid till : 31st May, 2026" [ref=e400] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/tree-house-group/
+            - generic [ref=e401]:
+              - img "Treehouse Hotels" [ref=e402]
+              - generic [ref=e404]:
+                - generic [ref=e405]: Get Up to 40% OFF* on
+                - generic [ref=e406]: Treehouse Hotels
+            - generic [ref=e407]:
+              - generic [ref=e408]: Enjoy Special discount of Up to 40%* on Treehouse Hotels
+              - generic [ref=e410]: "Valid till : 31st May, 2026"
+        - group "18 / 25" [ref=e411]:
+          - 'link "Mount Hotels Get Up to 40% OFF* on Mount Hotels Book Mount Hotels And Enjoy Up to 40% OFF* on Your Stays Valid till : 31st Jul, 2026" [ref=e412] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/mount-hotels/
+            - generic [ref=e413]:
+              - img "Mount Hotels" [ref=e414]
+              - generic [ref=e416]:
+                - generic [ref=e417]: Get Up to 40% OFF* on
+                - generic [ref=e418]: Mount Hotels
+            - generic [ref=e419]:
+              - generic [ref=e420]: Book Mount Hotels And Enjoy Up to 40% OFF* on Your Stays
+              - generic [ref=e422]: "Valid till : 31st Jul, 2026"
+        - group "19 / 25" [ref=e423]:
+          - 'link "Spree Hotels Get Up to 45% OFF on Spree Hotels Grab Amazing Offer On Hotel Like Never Before Valid till : 31st May, 2026 SPREE Copy Code" [ref=e424] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/spree-hotel/
+            - generic [ref=e425]:
+              - img "Spree Hotels" [ref=e426]
+              - generic [ref=e428]:
+                - generic [ref=e429]: Get Up to 45% OFF on
+                - generic [ref=e430]: Spree Hotels
+            - generic [ref=e431]:
+              - generic [ref=e432]: Grab Amazing Offer On Hotel Like Never Before
+              - generic [ref=e433]:
+                - generic [ref=e434]: "Valid till : 31st May, 2026"
+                - generic [ref=e436]:
+                  - generic [ref=e437]: SPREE
+                  - img "Copy Code" [ref=e439]
+        - group "20 / 25" [ref=e440]:
+          - 'link "Hotel Sonar Bangla Get Up to 35% OFF on Hotel Sonar Bangla Grab Up to 35% OFF* & Experience Rich Hospitality of Bengal Valid till : 31st Jul, 2026" [ref=e441] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/hotel-sonar-bangla/
+            - generic [ref=e442]:
+              - img "Hotel Sonar Bangla" [ref=e443]
+              - generic [ref=e445]:
+                - generic [ref=e446]: Get Up to 35% OFF on
+                - generic [ref=e447]: Hotel Sonar Bangla
+            - generic [ref=e448]:
+              - generic [ref=e449]: Grab Up to 35% OFF* & Experience Rich Hospitality of Bengal
+              - generic [ref=e451]: "Valid till : 31st Jul, 2026"
+        - group "21 / 25" [ref=e452]:
+          - 'link "on Hotel Bookings Grab Up to 60% OFF* on Hotel Bookings Enjoy Up to 60% OFF* on Hotel Bookings with EaseMyTrip Valid till : 30th Apr 2026 EMTHOTELS Copy Code" [ref=e453] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/emtstay.html
+            - generic [ref=e454]:
+              - img "on Hotel Bookings" [ref=e455]
+              - generic [ref=e457]:
+                - generic [ref=e458]: Grab Up to 60% OFF*
+                - generic [ref=e459]: on Hotel Bookings
+            - generic [ref=e460]:
+              - generic [ref=e461]: Enjoy Up to 60% OFF* on Hotel Bookings with EaseMyTrip
+              - generic [ref=e462]:
+                - generic [ref=e463]: "Valid till : 30th Apr 2026"
+                - generic [ref=e465]:
+                  - generic [ref=e466]: EMTHOTELS
+                  - img "Copy Code" [ref=e468]
+        - group "22 / 25" [ref=e469]:
+          - 'link "on First Hotel Bookings Incredible Discounts on First Hotel Bookings Register With Us Now & Enjoy Great Discounts on First Hotel Bookings Valid till : 30th Apr 2026 EMTFIRST Copy Code" [ref=e470] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/hotel-new-user.html
+            - generic [ref=e471]:
+              - img "on First Hotel Bookings" [ref=e472]
+              - generic [ref=e474]:
+                - generic [ref=e475]: Incredible Discounts
+                - generic [ref=e476]: on First Hotel Bookings
+            - generic [ref=e477]:
+              - generic [ref=e478]: Register With Us Now & Enjoy Great Discounts on First Hotel Bookings
+              - generic [ref=e479]:
+                - generic [ref=e480]: "Valid till : 30th Apr 2026"
+                - generic [ref=e482]:
+                  - generic [ref=e483]: EMTFIRST
+                  - img "Copy Code" [ref=e485]
+        - group "23 / 25" [ref=e486]:
+          - link "₹0 Payment Book Hotels With ₹0 Payment Book Your Favorite Hotels INR 0 with EaseMyTrip Book Now" [ref=e487] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/offers/book-now-pay-later.html
+            - generic [ref=e488]:
+              - img "₹0 Payment" [ref=e489]
+              - generic [ref=e491]:
+                - generic [ref=e492]: Book Hotels With
+                - generic [ref=e493]: ₹0 Payment
+            - generic [ref=e494]:
+              - generic [ref=e495]: Book Your Favorite Hotels INR 0 with EaseMyTrip
+              - generic [ref=e497]: Book Now
+        - group "24 / 25" [ref=e498]:
+          - link "Lowest Price Guarantee Introducing Lowest Price Guarantee Lowest Price Guarantee on Hotel Bookings Book Now" [ref=e499] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/deals/lowest-price-guarantee/
+            - generic [ref=e500]:
+              - img "Lowest Price Guarantee" [ref=e501]
+              - generic [ref=e503]:
+                - generic [ref=e504]: Introducing
+                - generic [ref=e505]: Lowest Price Guarantee
+            - generic [ref=e506]:
+              - generic [ref=e507]: Lowest Price Guarantee on Hotel Bookings
+              - generic [ref=e509]: Book Now
+        - group "25 / 25" [ref=e510]:
+          - 'link "Summit Hotels & Resorts Up to 35% OFF* on Summit Hotels & Resorts Enjoy Premium Stays With Up to 35% OFF* on Summit Hotels & Resorts Valid till : 30th June 2026" [ref=e511] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/hotels/chains/summit-hotels/
+            - generic [ref=e512]:
+              - img "Summit Hotels & Resorts" [ref=e513]
+              - generic [ref=e515]:
+                - generic [ref=e516]: Up to 35% OFF* on
+                - generic [ref=e517]: Summit Hotels & Resorts
+            - generic [ref=e518]:
+              - generic [ref=e519]: Enjoy Premium Stays With Up to 35% OFF* on Summit Hotels & Resorts
+              - generic [ref=e521]: "Valid till : 30th June 2026"
+      - button "Next slide" [ref=e522] [cursor=pointer]
+      - button "Previous slide" [ref=e523] [cursor=pointer]
+  - generic [ref=e525]:
+    - heading "Hotels of Choice" [level=2] [ref=e526]
+    - generic [ref=e527]:
+      - generic [ref=e528]:
+        - generic:
+          - link "DLS Hotels hotel DLS Hotels Explore More explore-arrow" [ref=e531] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/dls-hotels-deal/
+            - img "DLS Hotels" [ref=e532]
+            - img "hotel" [ref=e533]
+            - generic [ref=e534]:
+              - generic [ref=e535]: DLS Hotels
+              - generic [ref=e536]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e537]
+          - link "Voyage Hotels hotel Voyage Hotels Explore More explore-arrow" [ref=e540] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/voyage-hotels/
+            - img "Voyage Hotels" [ref=e541]
+            - img "hotel" [ref=e542]
+            - generic [ref=e543]:
+              - generic [ref=e544]: Voyage Hotels
+              - generic [ref=e545]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e546]
+          - link "lords-hotels-resorts hotel Lords Hotels Resorts Explore More explore-arrow" [ref=e549] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/lords-hotel/
+            - img "lords-hotels-resorts" [ref=e550]
+            - img "hotel" [ref=e551]
+            - generic [ref=e552]:
+              - generic [ref=e553]: Lords Hotels Resorts
+              - generic [ref=e554]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e555]
+          - link "Spree Hotels hotel Spree Hotels Explore More explore-arrow" [ref=e558] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/spree-hotel/
+            - img "Spree Hotels" [ref=e559]
+            - img "hotel" [ref=e560]
+            - generic [ref=e561]:
+              - generic [ref=e562]: Spree Hotels
+              - generic [ref=e563]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e564]
+          - link "Hotel Sonar Bangla hotel Hotel Sonar Bangla Explore More explore-arrow" [ref=e567] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/hotel-sonar-bangla/
+            - img "Hotel Sonar Bangla" [ref=e568]
+            - img "hotel" [ref=e569]
+            - generic [ref=e570]:
+              - generic [ref=e571]: Hotel Sonar Bangla
+              - generic [ref=e572]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e573]
+          - link "Amritara Hotels hotel Amritara Hotels Explore More explore-arrow" [ref=e576] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/amritara-hotels/
+            - img "Amritara Hotels" [ref=e577]
+            - img "hotel" [ref=e578]
+            - generic [ref=e579]:
+              - generic [ref=e580]: Amritara Hotels
+              - generic [ref=e581]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e582]
+          - link "Mount Hotels hotel Mount Hotels Explore More explore-arrow" [ref=e585] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/mount-hotels/
+            - img "Mount Hotels" [ref=e586]
+            - img "hotel" [ref=e587]
+            - generic [ref=e588]:
+              - generic [ref=e589]: Mount Hotels
+              - generic [ref=e590]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e591]
+          - link "Summit Hotels & Resorts hotel Summit Hotels & Resorts Explore More explore-arrow" [ref=e594] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/summit-hotels/
+            - img "Summit Hotels & Resorts" [ref=e595]
+            - img "hotel" [ref=e596]
+            - generic [ref=e597]:
+              - generic [ref=e598]: Summit Hotels & Resorts
+              - generic [ref=e599]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e600]
+          - link "Sinclairs Hotels & Resorts hotel Sinclairs Hotels & Resorts Explore More explore-arrow" [ref=e603] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/sinclairs-hotels-resorts/
+            - img "Sinclairs Hotels & Resorts" [ref=e604]
+            - img "hotel" [ref=e605]
+            - generic [ref=e606]:
+              - generic [ref=e607]: Sinclairs Hotels & Resorts
+              - generic [ref=e608]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e609]
+          - link "DLS Hotels hotel Sumi Yashshree Hotels & Resorts Explore More explore-arrow" [ref=e612] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/sumi-yashshree-hotels/
+            - img "DLS Hotels" [ref=e613]
+            - img "hotel" [ref=e614]
+            - generic [ref=e615]:
+              - generic [ref=e616]: Sumi Yashshree Hotels & Resorts
+              - generic [ref=e617]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e618]
+          - link "DLS Hotels hotel DLS Hotels Explore More explore-arrow" [ref=e621] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/dls-hotels-deal/
+            - img "DLS Hotels" [ref=e622]
+            - img "hotel" [ref=e623]
+            - generic [ref=e624]:
+              - generic [ref=e625]: DLS Hotels
+              - generic [ref=e626]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e627]
+          - link "Voyage Hotels hotel Voyage Hotels Explore More explore-arrow" [ref=e630] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/voyage-hotels/
+            - img "Voyage Hotels" [ref=e631]
+            - img "hotel" [ref=e632]
+            - generic [ref=e633]:
+              - generic [ref=e634]: Voyage Hotels
+              - generic [ref=e635]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e636]
+          - link "lords-hotels-resorts hotel Lords Hotels Resorts Explore More explore-arrow" [ref=e639] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/lords-hotel/
+            - img "lords-hotels-resorts" [ref=e640]
+            - img "hotel" [ref=e641]
+            - generic [ref=e642]:
+              - generic [ref=e643]: Lords Hotels Resorts
+              - generic [ref=e644]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e645]
+          - link "Spree Hotels hotel Spree Hotels Explore More explore-arrow" [ref=e648] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/spree-hotel/
+            - img "Spree Hotels" [ref=e649]
+            - img "hotel" [ref=e650]
+            - generic [ref=e651]:
+              - generic [ref=e652]: Spree Hotels
+              - generic [ref=e653]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e654]
+          - link "Hotel Sonar Bangla hotel Hotel Sonar Bangla Explore More explore-arrow" [ref=e657] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/hotel-sonar-bangla/
+            - img "Hotel Sonar Bangla" [ref=e658]
+            - img "hotel" [ref=e659]
+            - generic [ref=e660]:
+              - generic [ref=e661]: Hotel Sonar Bangla
+              - generic [ref=e662]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e663]
+          - link "Amritara Hotels hotel Amritara Hotels Explore More explore-arrow" [ref=e666] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/amritara-hotels/
+            - img "Amritara Hotels" [ref=e667]
+            - img "hotel" [ref=e668]
+            - generic [ref=e669]:
+              - generic [ref=e670]: Amritara Hotels
+              - generic [ref=e671]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e672]
+          - link "Mount Hotels hotel Mount Hotels Explore More explore-arrow" [ref=e675] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/mount-hotels/
+            - img "Mount Hotels" [ref=e676]
+            - img "hotel" [ref=e677]
+            - generic [ref=e678]:
+              - generic [ref=e679]: Mount Hotels
+              - generic [ref=e680]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e681]
+          - link "Summit Hotels & Resorts hotel Summit Hotels & Resorts Explore More explore-arrow" [ref=e684] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/summit-hotels/
+            - img "Summit Hotels & Resorts" [ref=e685]
+            - img "hotel" [ref=e686]
+            - generic [ref=e687]:
+              - generic [ref=e688]: Summit Hotels & Resorts
+              - generic [ref=e689]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e690]
+          - link "Sinclairs Hotels & Resorts hotel Sinclairs Hotels & Resorts Explore More explore-arrow" [ref=e693] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/sinclairs-hotels-resorts/
+            - img "Sinclairs Hotels & Resorts" [ref=e694]
+            - img "hotel" [ref=e695]
+            - generic [ref=e696]:
+              - generic [ref=e697]: Sinclairs Hotels & Resorts
+              - generic [ref=e698]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e699]
+          - link "DLS Hotels hotel Sumi Yashshree Hotels & Resorts Explore More explore-arrow" [ref=e702] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/chains/sumi-yashshree-hotels/
+            - img "DLS Hotels" [ref=e703]
+            - img "hotel" [ref=e704]
+            - generic [ref=e705]:
+              - generic [ref=e706]: Sumi Yashshree Hotels & Resorts
+              - generic [ref=e707]:
+                - text: Explore More
+                - img "explore-arrow" [ref=e708]
+      - generic [ref=e709]:
+        - button "next_arrow" [ref=e710] [cursor=pointer]:
+          - img "next_arrow" [ref=e711]
+        - button "prev_arrow" [ref=e712] [cursor=pointer]:
+          - img "prev_arrow" [ref=e713]
+  - generic [ref=e715]:
+    - generic [ref=e716]:
+      - heading "Book Hotels For Every Mood" [level=2] [ref=e717]
+      - paragraph [ref=e718]: Curated Escapes for Your Curious Soul!
+    - generic [ref=e719]:
+      - generic [ref=e720]:
+        - group "1 / 12" [ref=e721]:
+          - link "Weekend Getaways Explore More Explore" [ref=e722] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/trending-hotels/weekend-getaways/
+            - generic [ref=e724]:
+              - heading "Weekend Getaways" [level=3] [ref=e725]
+              - generic [ref=e726]:
+                - text: Explore More
+                - img "Explore" [ref=e727]
+        - group "2 / 12" [ref=e728]:
+          - link "Wildlife Adventure Explore More Explore" [ref=e729] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/trending-hotels/wildlife/
+            - generic [ref=e731]:
+              - heading "Wildlife Adventure" [level=3] [ref=e732]
+              - generic [ref=e733]:
+                - text: Explore More
+                - img "Explore" [ref=e734]
+        - group "3 / 12" [ref=e735]:
+          - link "Mountains Calling Explore More Explore" [ref=e736] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/trending-hotels/mountains/
+            - generic [ref=e738]:
+              - heading "Mountains Calling" [level=3] [ref=e739]
+              - generic [ref=e740]:
+                - text: Explore More
+                - img "Explore" [ref=e741]
+        - group "4 / 12" [ref=e742]:
+          - link "Beach Vacations Explore More Explore" [ref=e743] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/trending-hotels/beach/
+            - generic [ref=e745]:
+              - heading "Beach Vacations" [level=3] [ref=e746]
+              - generic [ref=e747]:
+                - text: Explore More
+                - img "Explore" [ref=e748]
+        - group "5 / 12" [ref=e749]:
+          - link "Weekend Getaways Explore More Explore" [ref=e750] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/trending-hotels/weekend-getaways/
+            - generic [ref=e752]:
+              - heading "Weekend Getaways" [level=3] [ref=e753]
+              - generic [ref=e754]:
+                - text: Explore More
+                - img "Explore" [ref=e755]
+        - group "6 / 12" [ref=e756]:
+          - link "Wildlife Adventure Explore More Explore" [ref=e757] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/trending-hotels/wildlife/
+            - generic [ref=e759]:
+              - heading "Wildlife Adventure" [level=3] [ref=e760]
+              - generic [ref=e761]:
+                - text: Explore More
+                - img "Explore" [ref=e762]
+        - group "7 / 12" [ref=e763]:
+          - link "Mountains Calling Explore More Explore" [ref=e764] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/trending-hotels/mountains/
+            - generic [ref=e766]:
+              - heading "Mountains Calling" [level=3] [ref=e767]
+              - generic [ref=e768]:
+                - text: Explore More
+                - img "Explore" [ref=e769]
+        - group "8 / 12" [ref=e770]:
+          - link "Beach Vacations Explore More Explore" [ref=e771] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/trending-hotels/beach/
+            - generic [ref=e773]:
+              - heading "Beach Vacations" [level=3] [ref=e774]
+              - generic [ref=e775]:
+                - text: Explore More
+                - img "Explore" [ref=e776]
+        - group "9 / 12" [ref=e777]:
+          - link "Weekend Getaways Explore More Explore" [ref=e778] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/trending-hotels/weekend-getaways/
+            - generic [ref=e780]:
+              - heading "Weekend Getaways" [level=3] [ref=e781]
+              - generic [ref=e782]:
+                - text: Explore More
+                - img "Explore" [ref=e783]
+        - group "10 / 12" [ref=e784]:
+          - link "Wildlife Adventure Explore More Explore" [ref=e785] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/trending-hotels/wildlife/
+            - generic [ref=e787]:
+              - heading "Wildlife Adventure" [level=3] [ref=e788]
+              - generic [ref=e789]:
+                - text: Explore More
+                - img "Explore" [ref=e790]
+        - group "11 / 12" [ref=e791]:
+          - link "Mountains Calling Explore More Explore" [ref=e792] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/trending-hotels/mountains/
+            - generic [ref=e794]:
+              - heading "Mountains Calling" [level=3] [ref=e795]
+              - generic [ref=e796]:
+                - text: Explore More
+                - img "Explore" [ref=e797]
+        - group "12 / 12" [ref=e798]:
+          - link "Beach Vacations Explore More Explore" [ref=e799] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/trending-hotels/beach/
+            - generic [ref=e801]:
+              - heading "Beach Vacations" [level=3] [ref=e802]
+              - generic [ref=e803]:
+                - text: Explore More
+                - img "Explore" [ref=e804]
+      - button "Next slide" [ref=e805] [cursor=pointer]
+      - button "Previous slide" [ref=e806] [cursor=pointer]
+  - generic [ref=e808]:
+    - heading "Book Hotels at Popular Destinations" [level=2] [ref=e810]
+    - generic [ref=e811]:
+      - generic [ref=e812]:
+        - link "Delhi" [ref=e814] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/hotels/hotels-in-delhi/
+          - img "Delhi" [ref=e815]
+        - generic [ref=e816]:
+          - heading "Delhi" [level=5] [ref=e817]:
+            - link "Delhi" [ref=e818] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-delhi/
+          - generic [ref=e819]:
+            - link "Hotels," [ref=e820] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-delhi/
+            - link "Budget Hotels," [ref=e821] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/budget-hotels-in-delhi/
+            - link "3 Star Hotels," [ref=e822] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/3-star-hotels-in-delhi/
+            - link "4 Star Hotels," [ref=e823] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/4-star-hotels-in-delhi/
+            - link "5 Star Hotels" [ref=e824] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/5-star-hotels-in-delhi/
+      - generic [ref=e825]:
+        - link "Goa" [ref=e827] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/hotels/hotels-in-goa/
+          - img "Goa" [ref=e828]
+        - generic [ref=e829]:
+          - heading "Goa" [level=5] [ref=e830]:
+            - link "Goa" [ref=e831] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-goa/
+          - generic [ref=e832]:
+            - link "Hotels," [ref=e833] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-goa/
+            - link "Budget Hotels," [ref=e834] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/budget-hotels-in-goa/
+            - link "3 Star Hotels," [ref=e835] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/3-star-hotels-in-goa/
+            - link "4 Star Hotels," [ref=e836] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/4-star-hotels-in-goa/
+            - link "5 Star Hotels" [ref=e837] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/5-star-hotels-in-goa/
+      - generic [ref=e838]:
+        - link "Mumbai" [ref=e840] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/hotels/hotels-in-mumbai/
+          - img "Mumbai" [ref=e841]
+        - generic [ref=e842]:
+          - heading "Mumbai" [level=5] [ref=e843]:
+            - link "Mumbai" [ref=e844] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-mumbai/
+          - generic [ref=e845]:
+            - link "Hotels," [ref=e846] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-mumbai/
+            - link "Budget Hotels," [ref=e847] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/budget-hotels-in-mumbai/
+            - link "3 Star Hotels," [ref=e848] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/3-star-hotels-in-mumbai/
+            - link "4 Star Hotels," [ref=e849] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/4-star-hotels-in-mumbai/
+            - link "5 Star Hotels" [ref=e850] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/5-star-hotels-in-mumbai/
+      - generic [ref=e851]:
+        - link "Shimla" [ref=e853] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/hotels/hotels-in-shimla/
+          - img "Shimla" [ref=e854]
+        - generic [ref=e855]:
+          - heading "Shimla" [level=5] [ref=e856]:
+            - link "Shimla" [ref=e857] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-shimla/
+          - generic [ref=e858]:
+            - link "Hotels," [ref=e859] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-shimla/
+            - link "Budget Hotels," [ref=e860] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/budget-hotels-in-shimla/
+            - link "3 Star Hotels," [ref=e861] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/3-star-hotels-in-shimla/
+            - link "4 Star Hotels," [ref=e862] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/4-star-hotels-in-shimla/
+            - link "5 Star Hotels" [ref=e863] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/5-star-hotels-in-shimla/
+      - generic [ref=e864]:
+        - link "manali" [ref=e866] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/hotels/hotels-in-manali/
+          - img "manali" [ref=e867]
+        - generic [ref=e868]:
+          - heading "Manali" [level=5] [ref=e869]:
+            - link "Manali" [ref=e870] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-manali/
+          - generic [ref=e871]:
+            - link "Hotels," [ref=e872] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-manali/
+            - link "Budget Hotels," [ref=e873] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/budget-hotels-in-manali/
+            - link "3 Star Hotels," [ref=e874] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/3-star-hotels-in-manali/
+            - link "4 Star Hotels," [ref=e875] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/4-star-hotels-in-manali/
+            - link "5 Star Hotels" [ref=e876] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/5-star-hotels-in-manali/
+      - generic [ref=e877]:
+        - link "Hyderabad" [ref=e879] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/hotels/hotels-in-hyderabad/
+          - img "Hyderabad" [ref=e880]
+        - generic [ref=e881]:
+          - heading "Hyderabad" [level=5] [ref=e882]:
+            - link "Hyderabad" [ref=e883] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-hyderabad/
+          - generic [ref=e884]:
+            - link "Hotels," [ref=e885] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-hyderabad/
+            - link "Budget Hotels," [ref=e886] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/budget-hotels-in-hyderabad/
+            - link "3 Star Hotels," [ref=e887] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/3-star-hotels-in-hyderabad/
+            - link "4 Star Hotels," [ref=e888] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/4-star-hotels-in-hyderabad/
+            - link "5 Star Hotels" [ref=e889] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/5-star-hotels-in-hyderabad/
+      - generic [ref=e890]:
+        - link "Chennai" [ref=e892] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/hotels/hotels-in-chennai/
+          - img "Chennai" [ref=e893]
+        - generic [ref=e894]:
+          - heading "Chennai" [level=5] [ref=e895]:
+            - link "Chennai" [ref=e896] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-chennai/
+          - generic [ref=e897]:
+            - link "Hotels," [ref=e898] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-chennai/
+            - link "Budget Hotels," [ref=e899] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/budget-hotels-in-chennai/
+            - link "3 Star Hotels," [ref=e900] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/3-star-hotels-in-chennai/
+            - link "4 Star Hotels," [ref=e901] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/4-star-hotels-in-chennai/
+            - link "5 Star Hotels" [ref=e902] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/5-star-hotels-in-chennai/
+      - generic [ref=e903]:
+        - link "Kolkata" [ref=e905] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/hotels/hotels-in-kolkata/
+          - img "Kolkata" [ref=e906]
+        - generic [ref=e907]:
+          - heading "Kolkata" [level=5] [ref=e908]:
+            - link "Kolkata" [ref=e909] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-kolkata/
+          - generic [ref=e910]:
+            - link "Hotels," [ref=e911] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-kolkata/
+            - link "Budget Hotels," [ref=e912] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/budget-hotels-in-kolkata/
+            - link "3 Star Hotels," [ref=e913] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/3-star-hotels-in-kolkata/
+            - link "4 Star Hotels," [ref=e914] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/4-star-hotels-in-kolkata/
+            - link "5 Star Hotels" [ref=e915] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/5-star-hotels-in-kolkata/
+      - generic [ref=e916]:
+        - link "Jaipur" [ref=e918] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/hotels/hotels-in-jaipur/
+          - img "Jaipur" [ref=e919]
+        - generic [ref=e920]:
+          - heading "Jaipur" [level=5] [ref=e921]:
+            - link "Jaipur" [ref=e922] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-jaipur/
+          - generic [ref=e923]:
+            - link "Hotels," [ref=e924] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-jaipur/
+            - link "Budget Hotels," [ref=e925] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/budget-hotels-in-jaipur/
+            - link "3 Star Hotels," [ref=e926] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/3-star-hotels-in-jaipur/
+            - link "4 Star Hotels," [ref=e927] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/4-star-hotels-in-jaipur/
+            - link "5 Star Hotels" [ref=e928] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/5-star-hotels-in-jaipur/
+      - generic [ref=e929]:
+        - link "Pune" [ref=e931] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/hotels/hotels-in-pune/
+          - img "Pune" [ref=e932]
+        - generic [ref=e933]:
+          - heading "Pune" [level=5] [ref=e934]:
+            - link "Pune" [ref=e935] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-pune/
+          - generic [ref=e936]:
+            - link "Hotels," [ref=e937] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-pune/
+            - link "Budget Hotels," [ref=e938] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/budget-hotels-in-pune/
+            - link "3 Star Hotels," [ref=e939] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/3-star-hotels-in-pune/
+            - link "4 Star Hotels," [ref=e940] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/4-star-hotels-in-pune/
+            - link "5 Star Hotels" [ref=e941] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/5-star-hotels-in-pune/
+      - generic [ref=e942]:
+        - link "Gurugram" [ref=e944] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/hotels/hotels-in-gurugram/
+          - img "Gurugram" [ref=e945]
+        - generic [ref=e946]:
+          - heading "Gurugram" [level=5] [ref=e947]:
+            - link "Gurugram" [ref=e948] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-gurugram/
+          - generic [ref=e949]:
+            - link "Hotels," [ref=e950] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-gurugram/
+            - link "Budget Hotels," [ref=e951] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/budget-hotels-in-gurugram/
+            - link "3 Star Hotels," [ref=e952] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/3-star-hotels-in-gurugram/
+            - link "4 Star Hotels," [ref=e953] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/4-star-hotels-in-gurugram/
+            - link "5 Star Hotels" [ref=e954] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/5-star-hotels-in-gurugram/
+      - generic [ref=e955]:
+        - link "Ahmedabad" [ref=e957] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/hotels/hotels-in-ahmedabad/
+          - img "Ahmedabad" [ref=e958]
+        - generic [ref=e959]:
+          - heading "Ahemdabad" [level=5] [ref=e960]:
+            - link "Ahemdabad" [ref=e961] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-ahmedabad/
+          - generic [ref=e962]:
+            - link "Hotels," [ref=e963] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/hotels-in-ahmedabad/
+            - link "Budget Hotels," [ref=e964] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/budget-hotels-in-ahmedabad/
+            - link "3 Star Hotels," [ref=e965] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/3-star-hotels-in-ahmedabad/
+            - link "4 Star Hotels," [ref=e966] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/4-star-hotels-in-ahmedabad/
+            - link "5 Star Hotels" [ref=e967] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/hotels/5-star-hotels-in-ahmedabad/
+    - button "View More" [ref=e969] [cursor=pointer]
+  - generic [ref=e971]:
+    - heading "Our Top Hotel Chains" [level=2] [ref=e972]
+    - paragraph [ref=e973]: EaseMyTrip has a wide range of luxury and budget-friendly hotel chain properties. We have picked the finest hotels in India with world-class amenities. We bring you not only a stay option, but an experience in your budget to enjoy the luxury. We make sure that all the hotels are safe, hygienic, comfortable, and easily approachable when it comes to location. Book your hotel with EaseMyTrip and don't forget to grab an amazing hotel deal to save huge on your stay.
+    - generic [ref=e974]:
+      - link "Amritara Hotel Logo" [ref=e976] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/amritara-hotels/
+        - img "Amritara Hotel Logo" [ref=e977]
+      - link "Byke Hotel Logo" [ref=e979] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/the-byke-hotels/
+        - img "Byke Hotel Logo" [ref=e980]
+      - link "treehouse Hotel Logo" [ref=e982] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/tree-house-group/
+        - img "treehouse Hotel Logo" [ref=e983]
+      - link "treat-hotel Logo" [ref=e985] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/treat-group-of-hotels/
+        - img "treat-hotel Logo" [ref=e986]
+      - link "Spree Hotel Logo" [ref=e988] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/spree-hotel/
+        - img "Spree Hotel Logo" [ref=e989]
+      - link "Justa Hotels Logo" [ref=e991] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/justa-hotels/
+        - img "Justa Hotels Logo" [ref=e992]
+      - link "Apple-Hotels-Resorts Logo" [ref=e994] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/7-Apple-Hotels-Resorts/
+        - img "Apple-Hotels-Resorts Logo" [ref=e995]
+      - link "sumi-yashshree Logo" [ref=e997] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/sumi-yashshree-hotels/
+        - img "sumi-yashshree Logo" [ref=e998]
+      - link "Sinclairs Hotels Logo" [ref=e1000] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/sinclairs-hotels-resorts/
+        - img "Sinclairs Hotels Logo" [ref=e1001]
+      - link "Sumit Hotels Logo" [ref=e1003] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/summit-hotels/
+        - img "Sumit Hotels Logo" [ref=e1004]
+      - link "Hotel Logo" [ref=e1006] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/mount-hotels/
+        - img "Hotel Logo" [ref=e1007]
+      - link "zone the park Hotel Logo" [ref=e1009] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/zone-hotel/
+        - img "zone the park Hotel Logo" [ref=e1010]
+      - link "Hotel Sonar Bangla Logo" [ref=e1012] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/hotel-sonar-bangla/
+        - img "Hotel Sonar Bangla Logo" [ref=e1013]
+      - link "Hotel avianna-group Logo" [ref=e1015] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/avianna-group/
+        - img "Hotel avianna-group Logo" [ref=e1016]
+      - link "Hotel voyage-hotels Logo" [ref=e1018] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/voyage-hotels/
+        - img "Hotel voyage-hotels Logo" [ref=e1019]
+      - link "dls Hotel Logo" [ref=e1021] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/dls-hotels-deal/
+        - img "dls Hotel Logo" [ref=e1022]
+      - link "lords Hotel Logo" [ref=e1024] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/lords-hotel/
+        - img "lords Hotel Logo" [ref=e1025]
+      - link "lords Hotel Logo" [ref=e1027] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/elivaas-hotel/
+        - img "lords Hotel Logo" [ref=e1028]
+      - link "The Clarks Hotels & Resorts" [ref=e1030] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/chains/clarks-hotels/
+        - img "The Clarks Hotels & Resorts" [ref=e1031]
+  - generic [ref=e1033]:
+    - img "app-img" [ref=e1036]
+    - generic [ref=e1037]:
+      - generic [ref=e1038]: Highest-rated mobile app
+      - generic [ref=e1040]:
+        - generic [ref=e1041]:
+          - generic [ref=e1042]: "4.6"
+          - generic [ref=e1043]:
+            - img [ref=e1044]
+            - img [ref=e1045]
+            - img [ref=e1046]
+            - img [ref=e1047]
+            - img [ref=e1048]
+          - generic [ref=e1049]:
+            - img [ref=e1050]
+            - generic [ref=e1051]: 4,83,459
+        - generic [ref=e1052]:
+          - generic [ref=e1054]: "5"
+          - generic [ref=e1057]: "4"
+          - generic [ref=e1060]: "3"
+          - generic [ref=e1063]: "2"
+          - generic [ref=e1066]: "1"
+    - generic [ref=e1069]:
+      - paragraph [ref=e1070]: Trusted By
+      - paragraph [ref=e1071]: 30 Million+ Customers
+    - generic [ref=e1072]:
+      - generic [ref=e1073]:
+        - generic [ref=e1074]: Download EaseMyTrip App
+        - generic [ref=e1075]: "Save Up to Rs.5000 OFF on your first hotel booking: EMTGREET"
+        - paragraph [ref=e1076]: For Hassle-Free Hotel Booking
+      - generic [ref=e1078]:
+        - generic [ref=e1079]:
+          - link "google-play-icon" [ref=e1080] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.easemytrip.android
+            - img "google-play-icon" [ref=e1081]
+          - link "app-store-icon" [ref=e1082] [cursor=pointer]:
+            - /url: https://apps.apple.com/in/app/easemytrip-flight-booking/id1053030595
+            - img "app-store-icon" [ref=e1083]
+        - img "app-qrcode" [ref=e1085]
+  - generic [ref=e1086]:
+    - generic [ref=e1087]:
+      - generic [ref=e1088]:
+        - heading "Cheapest Deals on Budget & Luxury Hotels are Available at EaseMyTrip" [level=2] [ref=e1089]
+        - paragraph [ref=e1090]: Due to the huge influx of tourists in India, EaseMyTrip offers a wide range of luxury, deluxe and budget hotels to them. Choose to stay in luxury and comfort with the greatest discounts available on hotel bookings. We list the classiest budget hotels on our site along with some of the prominent international hotel chains of India including Oberoi Group, ITC Group, Taj Group, Le Meridian Group and many others. Ranging from class hotels to luxury beach resorts, each hotel on our site gives you a memorable staying experience. Along with deluxe, budget and luxury hotels, EaseMyTrip also displays a number of heritage hotels that offer you a royal stay. Enjoy cheap hotel deals for any destination with great savings.
+        - paragraph
+      - img "Luxurious Hotel" [ref=e1092]
+    - button "Read More" [ref=e1094] [cursor=pointer]
+  - generic [ref=e1095]:
+    - heading "Why Book Hotels with EaseMyTrip.com?" [level=2] [ref=e1097]
+    - generic [ref=e1098]:
+      - generic [ref=e1099]:
+        - img "extensive-hotel-options" [ref=e1101]
+        - generic [ref=e1102]: Extensive Hotel Options
+        - generic [ref=e1103]: Best hotels available for different destinations to offer you the stay of a lifetime.
+      - generic [ref=e1104]:
+        - img "saving-on-hotel-booking" [ref=e1106]
+        - generic [ref=e1107]: Savings on Hotel Booking
+        - generic [ref=e1108]: Enjoy hotel bookings with the best offers and discounts and make your stay unforgettable.
+      - generic [ref=e1109]:
+        - img "hotel-ratings" [ref=e1111]
+        - generic [ref=e1112]: Hotel Ratings
+        - generic [ref=e1113]: All our hotels have good ratings on Trip Advisor and are recommended by users.
+      - generic [ref=e1114]:
+        - img "best-price" [ref=e1116]
+        - generic [ref=e1117]: Best Price
+        - generic [ref=e1118]: Get excellent hotels/resorts at the best prices to pamper your desires.
+  - generic [ref=e1119]:
+    - heading "FAQ's" [level=2] [ref=e1121]
+    - generic [ref=e1122]:
+      - heading "How can I save while booking hotels?" [level=3] [ref=e1124] [cursor=pointer]
+      - heading "Can I book a hotel with a local id?" [level=3] [ref=e1126] [cursor=pointer]
+      - heading "How can I get early check-in or late check-out in a hotel?" [level=3] [ref=e1128] [cursor=pointer]
+      - heading "How can unmarried couples book hotels in india?" [level=3] [ref=e1130] [cursor=pointer]
+      - heading "How can I book cheap hotel rooms in 5 star hotels?" [level=3] [ref=e1132] [cursor=pointer]
+      - heading "How to book hotel online?" [level=3] [ref=e1134] [cursor=pointer]
+  - generic [ref=e1136]:
+    - generic [ref=e1139]:
+      - generic [ref=e1140]:
+        - list [ref=e1142]:
+          - button "OUR OFFERINGS" [ref=e1143] [cursor=pointer]
+          - button "QUICK LINKS" [ref=e1144] [cursor=pointer]
+          - button "POPULAR DESTINATION" [ref=e1145] [cursor=pointer]
+          - button "INTERNATIONAL DESTINATION" [ref=e1146] [cursor=pointer]
+          - button "POPULAR AIRLINE" [ref=e1147] [cursor=pointer]
+          - button "CONNECT WITH US" [ref=e1148] [cursor=pointer]
+          - button "OFFERS" [ref=e1149] [cursor=pointer]
+          - button "EMT INSIGHTS" [ref=e1150] [cursor=pointer]
+          - button "MEDIA" [ref=e1151] [cursor=pointer]
+          - link "INVESTOR RELATIONS" [ref=e1152] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/investor-relations.html
+          - link "CURRENT OPENINGS" [ref=e1153] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/career.html
+        - generic [ref=e1155]:
+          - paragraph [ref=e1156]: Make your travel easy with a wide range of products and services.
+          - list [ref=e1158]:
+            - listitem [ref=e1159]:
+              - link "Flight" [ref=e1160] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/flights/
+            - listitem [ref=e1161]:
+              - link "Hotels" [ref=e1162] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/hotels/
+            - listitem [ref=e1163]:
+              - link "Trains" [ref=e1164] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/railways/
+            - listitem [ref=e1165]:
+              - link "Holidays" [ref=e1166] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/holidays/
+            - listitem [ref=e1167]:
+              - link "Bus" [ref=e1168] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/bus/
+            - listitem [ref=e1169]:
+              - link "Flight Status" [ref=e1170] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/flights/flight-status/
+            - listitem [ref=e1171]:
+              - link "Cabs" [ref=e1172] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/cabs/
+            - listitem [ref=e1173]:
+              - link "Airlines" [ref=e1174] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/directory/airlines.html
+            - listitem [ref=e1175]:
+              - link "Airports" [ref=e1176] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/directory/airports-in-india.html
+            - listitem [ref=e1177]:
+              - link "Travel Guides" [ref=e1178] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/travel-guides.html
+            - listitem [ref=e1179]:
+              - link "Check PNR Status" [ref=e1180] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/railways/pnr-status/
+            - listitem [ref=e1181]:
+              - link "EMT PRO" [ref=e1182] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/emtpro
+            - listitem [ref=e1183]:
+              - link "Activities" [ref=e1184] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/activities/
+            - listitem [ref=e1185]:
+              - link "Travel Updates" [ref=e1186] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/travel-updates.html
+            - listitem [ref=e1187]:
+              - link "Corporate travel" [ref=e1188] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/corporate
+            - listitem [ref=e1189]:
+              - link "Blog" [ref=e1190] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/blog/
+            - listitem [ref=e1191]:
+              - link "Flight Check-in" [ref=e1192] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/flights/web-check-in/
+            - listitem [ref=e1193]:
+              - link "VIP Cabs" [ref=e1194] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/bookvipcabs.html
+      - generic [ref=e1195]:
+        - generic [ref=e1196]:
+          - img "EaseMyTrip.com" [ref=e1198]
+          - paragraph [ref=e1200]: EaseMyTrip offers 'End to End' travel solutions including air tickets for more than 400 international and domestic airlines, hotel bookings for nearly 1 million hotels in India and abroad, cab booking with 4000+ cab operators, bus tickets with 2000+ bus operators, and railway tickets in India for all major cities.
+        - generic [ref=e1201]:
+          - generic [ref=e1202]: DOWNLOAD EASEMYTRIP APP
+          - generic [ref=e1204]:
+            - link "Download on Android" [ref=e1206] [cursor=pointer]:
+              - /url: //play.google.com/store/apps/details?id=com.easemytrip.android
+              - img "Download on Android"
+            - link "Download on IOS" [ref=e1208] [cursor=pointer]:
+              - /url: https://itunes.apple.com/in/app/easemytrip-flight-booking/id1053030595?mt=8
+              - img "Download on IOS" [ref=e1209]
+        - generic [ref=e1210]:
+          - generic [ref=e1211]: SCAN QR CODE
+          - img [ref=e1215]
+    - generic [ref=e1216]:
+      - generic [ref=e1217]: Copyright © 2026 EaseMyTrip
+      - img [ref=e1219]
+```
+
+# Test source
+
+```ts
+  1  | import { Page } from '@playwright/test';
+  2  | 
+  3  | /**
+  4  |  * BasePage
+  5  |  * All Page Object classes extend this. Provides common helpers
+  6  |  * (navigate, waitForPageLoad) and holds the `page` reference.
+  7  |  */
+  8  | export class BasePage {
+  9  |   protected page: Page;
+  10 | 
+  11 |   constructor(page: Page) {
+  12 |     this.page = page;
+  13 |   }
+  14 | 
+  15 |   async navigate(path: string = ''): Promise<void> {
+> 16 |     await this.page.goto(path);
+     |                     ^ Error: page.goto: Test timeout of 30000ms exceeded.
+  17 |   }
+  18 | 
+  19 |   async waitForPageLoad(): Promise<void> {
+  20 |     await this.page.waitForLoadState('domcontentloaded');
+  21 |   }
+  22 | 
+  23 |   async getTitle(): Promise<string> {
+  24 |     return this.page.title();
+  25 |   }
+  26 | }
+  27 | 
+```

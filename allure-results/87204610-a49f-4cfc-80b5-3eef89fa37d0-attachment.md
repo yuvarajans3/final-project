@@ -1,0 +1,442 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: scenario2.spec.ts >> Scenario 2 - Gift Card Purchase >> Test Case 1 - Navigation and Gift Card Form Fill
+- Location: tests\scenario2.spec.ts:11:7
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e6]:
+      - link "easemytrip.com" [ref=e8] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/
+      - list [ref=e12]:
+        - listitem [ref=e13]:
+          - link "FLIGHTS" [ref=e14] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/flights.html
+            - generic [ref=e16]: FLIGHTS
+        - listitem [ref=e17]:
+          - link "HOTELS" [ref=e18] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/hotels/
+            - generic [ref=e20]: HOTELS
+        - listitem [ref=e21]:
+          - link "TRAINS" [ref=e22] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/railways/
+            - generic [ref=e24]: TRAINS
+        - listitem [ref=e25]:
+          - link "BUS" [ref=e26] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/bus/
+            - generic [ref=e28]: BUS
+        - listitem [ref=e29]:
+          - link "HOLIDAYS" [ref=e30] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/holidays/
+            - generic [ref=e32]: HOLIDAYS
+        - listitem [ref=e33]:
+          - link "CABS" [ref=e34] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/cabs/
+            - generic [ref=e36]: CABS
+        - listitem [ref=e37]:
+          - link "Activities" [ref=e38] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/activities/
+            - generic [ref=e40]: Activities
+        - listitem [ref=e41]:
+          - link "Visa" [ref=e42] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/visa-booking/
+            - generic [ref=e44]: Visa
+        - listitem [ref=e45] [cursor=pointer]:
+          - generic [ref=e48]: More
+          - generic:
+            - link "EaseMyTrip Cards Apply now to get Rewards" [ref=e49]:
+              - /url: https://www.emtcards.in/
+              - generic [ref=e51]:
+                - generic [ref=e52]: EaseMyTrip Cards
+                - generic [ref=e53]: Apply now to get Rewards
+            - link "EasyEloped For Romantic Getaways" [ref=e54]:
+              - /url: https://www.easyeloped.com/
+              - generic [ref=e56]:
+                - generic [ref=e57]: EasyEloped
+                - generic [ref=e58]: For Romantic Getaways
+            - link "EasyDarshan Spiritual Tours in India" [ref=e59]:
+              - /url: https://www.easydarshan.com/
+              - generic [ref=e61]:
+                - generic [ref=e62]: EasyDarshan
+                - generic [ref=e63]: Spiritual Tours in India
+            - link "Airport service Enjoy airport service" [ref=e64]:
+              - /url: https://www.easemytrip.com/airport-experience.html
+              - generic [ref=e66]:
+                - generic [ref=e67]: Airport service
+                - generic [ref=e68]: Enjoy airport service
+            - link "Gift Card Buy giftcards here" [ref=e69]:
+              - /url: https://www.easemytrip.com/giftcard/
+              - generic [ref=e71]:
+                - generic [ref=e72]: Gift Card
+                - generic [ref=e73]: Buy giftcards here
+            - link "Offers Check Best latest offers" [ref=e74]:
+              - /url: https://www.easemytrip.com/deals.html
+              - generic [ref=e76]:
+                - generic [ref=e77]: Offers
+                - generic [ref=e78]: Check Best latest offers
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - generic [ref=e82] [cursor=pointer]:
+            - generic [ref=e84]: Customer Service
+            - generic:
+              - generic [ref=e88]:
+                - generic [ref=e89]: Call Support
+                - generic [ref=e90]: "Tel : 011 - 43131313, 43030303"
+              - link "Mail Support Care@easemytrip.com" [ref=e91]:
+                - /url: mailto:care@easemytrip.com
+                - generic [ref=e93]:
+                  - generic [ref=e94]: Mail Support
+                  - generic [ref=e95]: Care@easemytrip.com
+          - img "Toggle contrast mode" [ref=e98] [cursor=pointer]
+        - generic [ref=e99] [cursor=pointer]:
+          - generic [ref=e100]: Login or Signup
+          - generic:
+            - generic [ref=e103]:
+              - generic [ref=e104]: Customer Login
+              - generic [ref=e105]: Login & check bookings
+            - link "Corporate Travel Login corporate account" [ref=e106]:
+              - /url: https://www.easemytrip.com/corporate/
+              - generic [ref=e108]:
+                - generic [ref=e109]: Corporate Travel
+                - generic [ref=e110]: Login corporate account
+            - link "Agent Login Login your agent account" [ref=e111]:
+              - /url: https://www.easemytrip.com/agents/
+              - generic [ref=e113]:
+                - generic [ref=e114]: Agent Login
+                - generic [ref=e115]: Login your agent account
+            - link "My Booking Manage your bookings here" [ref=e116]:
+              - /url: https://mybookings.easemytrip.com/
+              - generic [ref=e118]:
+                - generic [ref=e119]: My Booking
+                - generic [ref=e120]: Manage your bookings here
+    - navigation [ref=e121]:
+      - generic [ref=e123] [cursor=pointer]: ✖
+      - list [ref=e125]:
+        - listitem [ref=e126]:
+          - link "Features" [ref=e127] [cursor=pointer]:
+            - /url: "#"
+            - text: Features
+        - listitem [ref=e129]:
+          - link "Services" [ref=e130] [cursor=pointer]:
+            - /url: "#"
+            - text: Services
+        - listitem [ref=e132]:
+          - link "Portfolio" [ref=e133] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=e134]:
+          - link "Overview" [ref=e135] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=e136]:
+          - link "Shortcuts" [ref=e137] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=e138]:
+          - link "Feedback" [ref=e139] [cursor=pointer]:
+            - /url: "#"
+  - generic [ref=e143]: Send New Year Special Gift
+  - generic [ref=e145]:
+    - generic [ref=e147]:
+      - heading "Select Gift Card Category" [level=3] [ref=e148]
+      - generic [ref=e149]:
+        - generic:
+          - button "Previous" [disabled] [ref=e150] [cursor=pointer]: ←Previous
+          - generic [ref=e152]:
+            - generic [ref=e156] [cursor=pointer]:
+              - img [ref=e158]
+              - text: New Year
+            - generic [ref=e162] [cursor=pointer]:
+              - img [ref=e164]
+              - text: Anniversary
+            - generic [ref=e168] [cursor=pointer]:
+              - img [ref=e170]
+              - text: Birthday
+            - generic [ref=e174] [cursor=pointer]:
+              - img [ref=e176]
+              - text: Holiday
+            - generic [ref=e180] [cursor=pointer]:
+              - img [ref=e182]
+              - text: Valentine's Day
+            - generic [ref=e186] [cursor=pointer]:
+              - img [ref=e188]
+              - text: Wedding
+            - generic [ref=e192] [cursor=pointer]:
+              - img [ref=e194]
+              - text: Congratulations
+            - generic [ref=e198] [cursor=pointer]:
+              - img [ref=e200]
+              - text: Christmas
+            - generic [ref=e204] [cursor=pointer]:
+              - img [ref=e206]
+              - text: EaseMyTrip Gift Card
+            - generic [ref=e210] [cursor=pointer]:
+              - img [ref=e212]
+              - text: Hotel
+            - generic [ref=e216] [cursor=pointer]:
+              - img [ref=e218]
+              - text: Eid
+            - generic [ref=e222] [cursor=pointer]:
+              - img [ref=e224]
+              - text: Thank You
+            - generic [ref=e228] [cursor=pointer]:
+              - img [ref=e230]
+              - text: Holi
+            - generic [ref=e234] [cursor=pointer]:
+              - img [ref=e236]
+              - text: Rakshabandhan
+            - generic [ref=e240] [cursor=pointer]:
+              - img [ref=e242]
+              - text: Diwali
+            - generic [ref=e246] [cursor=pointer]:
+              - img [ref=e248]
+              - text: Bhai Dooj
+            - generic [ref=e252] [cursor=pointer]:
+              - img [ref=e254]
+              - text: Ganesh Chaturthi
+            - generic [ref=e258] [cursor=pointer]:
+              - img [ref=e260]
+              - text: Qorum Watch
+          - button "Next" [ref=e261] [cursor=pointer]: →Next
+      - generic [ref=e262]:
+        - heading "Enter Gift Card Details" [level=4] [ref=e263]
+        - generic [ref=e265]:
+          - generic [ref=e266]: Enter Denomination
+          - textbox "Min 500 - 50000" [ref=e267]:
+            - /placeholder: Min 500 -  50000
+            - text: "1000"
+          - paragraph
+        - generic [ref=e269]:
+          - generic [ref=e270]: Select Quantity
+          - combobox [ref=e271]:
+            - option "--Select Quantity--"
+            - option "1" [selected]
+            - option "2"
+            - option "3"
+            - option "4"
+            - option "5"
+            - option "6"
+            - option "7"
+            - option "8"
+            - option "9"
+            - option "10"
+          - paragraph
+        - generic [ref=e273]:
+          - generic [ref=e274]: Delivery Date
+          - generic [ref=e275]:
+            - generic [ref=e277] [cursor=pointer]:
+              - text: Today
+              - radio "Today" [checked] [ref=e278]
+            - generic [ref=e281] [cursor=pointer]:
+              - text: Later
+              - radio "Later" [ref=e282]
+        - heading "Enter Sender and Receiver Details" [level=4] [ref=e284]
+        - generic:
+          - generic [ref=e285]:
+            - generic [ref=e286]:
+              - generic [ref=e287]: Sender details
+              - textbox "Sender Name*" [ref=e288]: John
+              - paragraph
+            - generic [ref=e289]:
+              - textbox "Sender email address*" [ref=e290]: john12mailcom
+              - paragraph
+            - generic [ref=e291]:
+              - textbox "Sender 10 digits mobile number*" [ref=e292]: "9876543210"
+              - paragraph [ref=e293]: OTP will be sent to this number
+              - paragraph
+          - generic [ref=e294]:
+            - generic [ref=e295]:
+              - generic [ref=e296]:
+                - generic [ref=e297]: Receiver Details
+                - generic [ref=e298]:
+                  - checkbox "Receiver Details Same as sender details" [ref=e299] [cursor=pointer]
+                  - text: Same as sender details
+              - textbox "Receiver name*" [ref=e300]: Doe
+              - paragraph
+            - generic [ref=e301]:
+              - textbox "Receiver email address*" [ref=e302]: doe12@gmail.com
+              - paragraph
+            - generic [ref=e303]:
+              - textbox "Retype receiver email address*" [ref=e304]: doe12@gmail.com
+              - paragraph
+            - generic [ref=e305]:
+              - textbox [active] [ref=e306]: "9876543201"
+              - paragraph
+        - generic [ref=e307]:
+          - generic [ref=e308]:
+            - checkbox [ref=e309] [cursor=pointer]
+            - text: I accept the
+            - link "Terms and Conditions" [ref=e310] [cursor=pointer]:
+              - /url: "#"
+          - paragraph
+        - generic [ref=e311]:
+          - generic [ref=e313]: Payable Amount ₹ 1000
+          - generic [ref=e314] [cursor=pointer]: Pay Now
+    - text: ₹ ₹ ₹ ₹ ₹ ₹ ₹
+    - generic [ref=e316]:
+      - generic:
+        - generic [ref=e317]: Preview E-Gift Card
+        - generic [ref=e319]:
+          - paragraph [ref=e320]: Hi Doe,
+          - paragraph [ref=e321]: You have received a travel E-Gift card worth Rs. 1000 from "John". You may redeem this on EaseMyTrip by entering the Card Number .
+        - img "card banner" [ref=e323]
+        - generic [ref=e324]:
+          - generic [ref=e325]:
+            - text: New Year E-Gift Card
+            - generic [ref=e326]: "Gift Card No. : 1234xxxxxxxx"
+            - generic [ref=e327]: "Valid Till : 27-05-2027"
+          - generic [ref=e328]: T&C apply*
+  - generic [ref=e330]:
+    - generic [ref=e331]: How to Redeem
+    - generic [ref=e332]: You can redeem EaseMyTrip Gift Card on EMT website and mobile apps (android and iOS).
+    - generic [ref=e333]: To redeem the voucher, follow some simple steps.
+    - generic:
+      - generic [ref=e334]:
+        - heading "Step 1" [level=5] [ref=e335]
+        - img "choose" [ref=e337]
+        - paragraph [ref=e338]:
+          - text: Choose flight/hotel/holiday/bus/train/cab for your
+          - text: preferred destination.
+      - generic [ref=e339]:
+        - heading "Step 2" [level=5] [ref=e340]
+        - img "detail" [ref=e342]
+        - paragraph [ref=e343]: Fill the required details and come to the payment page
+      - generic [ref=e344]:
+        - heading "Step 3" [level=5] [ref=e345]
+        - img "chosse gifts" [ref=e347]
+        - paragraph [ref=e348]: Among payment options, choose the gift cards for making payments
+      - generic [ref=e349]:
+        - heading "Step 4" [level=5] [ref=e350]
+        - img "card number" [ref=e352]
+        - paragraph [ref=e353]: Enter your gift card number followed on the card
+      - generic [ref=e354]:
+        - heading "Step 5" [level=5] [ref=e355]
+        - img "make payment" [ref=e357]
+        - paragraph [ref=e358]: Continue to ‘make payment’ option and pay the remaining amount (if any) using other listed payment options
+  - generic [ref=e360]:
+    - paragraph [ref=e361]: New Year calls for a grand celebration and it is one of the most celebrated holidays. This special occasion brings festivities all across the globe and people welcome the coming year by having fun in parties, taking New Year resolutions and by enjoying the fireworks. Different traditions are followed at different destinations. People in European countries enjoy the fireworks in midnight whereas in Philippines everyone enjoys a special meal at midnight along with twelve round fruits which is the symbol of prosperity. Almost every destination all around the world celebrates New Year as it indicates new beginnings and there can be no better way than starting the year with traveling.
+    - paragraph [ref=e362]: So, in case you’re thinking of a better gift for your friends, relatives or near and dear ones then EaseMyTrip have a specially curated New Year gifts voucher. This EaseMyTrip New Year gift voucher is the gift which your dear ones will never forget and will cherish for life. With New Year gift voucher one can plan their holidays wherever they wish for and can spend some unforgettable days. So, don’t wait! This New Year makes someone smile with EaseMyTrip gift voucher because New Year is meant for new memories.
+  - generic [ref=e364]:
+    - generic [ref=e365]: FAQ's
+    - generic [ref=e367]:
+      - generic [ref=e369] [cursor=pointer]: What is EaseMyTrip Gift Card?
+      - generic [ref=e371] [cursor=pointer]: What are the types of EaseMyTrip Gift Card?
+      - generic [ref=e373] [cursor=pointer]: How can I buy an EaseMyTrip Gift Card?
+      - generic [ref=e375] [cursor=pointer]: What is the validity of EaseMyTrip Gift Cards?
+      - generic [ref=e377] [cursor=pointer]: I had applied my Gift Card(s) but the transaction failed. Amount has been deducted from the card.
+      - generic [ref=e379] [cursor=pointer]: How will I receive the Gift Cards?
+      - generic [ref=e381] [cursor=pointer]: How to redeem EaseMyTrip Gift Card?
+      - generic [ref=e383] [cursor=pointer]: Can I use gift card to book travel on EMT Mobile App?
+      - generic [ref=e385] [cursor=pointer]: Can I redeem multiple EaseMyTrip Gift Card in 1 transaction?
+      - generic [ref=e387] [cursor=pointer]: What happens if my booking amount is lesser than the Gift Card amount?
+      - generic [ref=e389] [cursor=pointer]: What happens if I cancel my booking?
+      - generic [ref=e391] [cursor=pointer]: If I cancel the Gift Card, will I get my refund?
+  - generic [ref=e393]:
+    - generic [ref=e396]:
+      - generic [ref=e397]:
+        - list [ref=e399]:
+          - button "OUR OFFERINGS" [ref=e400] [cursor=pointer]
+          - button "QUICK LINKS" [ref=e401] [cursor=pointer]
+          - button "POPULAR DESTINATION" [ref=e402] [cursor=pointer]
+          - button "INTERNATIONAL DESTINATION" [ref=e403] [cursor=pointer]
+          - button "POPULAR AIRLINE" [ref=e404] [cursor=pointer]
+          - button "CONNECT WITH US" [ref=e405] [cursor=pointer]
+          - button "OFFERS" [ref=e406] [cursor=pointer]
+          - button "EMT INSIGHTS" [ref=e407] [cursor=pointer]
+          - button "MEDIA" [ref=e408] [cursor=pointer]
+          - link "INVESTOR RELATIONS" [ref=e409] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/investor-relations.html
+          - link "CURRENT OPENINGS" [ref=e410] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/career.html
+        - generic [ref=e412]:
+          - paragraph [ref=e413]: Make your travel easy with a wide range of products and services.
+          - list [ref=e415]:
+            - listitem [ref=e416]:
+              - link "Flight" [ref=e417] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/flights/
+            - listitem [ref=e418]:
+              - link "Hotels" [ref=e419] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/hotels/
+            - listitem [ref=e420]:
+              - link "Trains" [ref=e421] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/railways/
+            - listitem [ref=e422]:
+              - link "Holidays" [ref=e423] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/holidays/
+            - listitem [ref=e424]:
+              - link "Bus" [ref=e425] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/bus/
+            - listitem [ref=e426]:
+              - link "Flight Status" [ref=e427] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/flights/flight-status/
+            - listitem [ref=e428]:
+              - link "Cabs" [ref=e429] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/cabs/
+            - listitem [ref=e430]:
+              - link "Airlines" [ref=e431] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/directory/airlines.html
+            - listitem [ref=e432]:
+              - link "Airports" [ref=e433] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/directory/airports-in-india.html
+            - listitem [ref=e434]:
+              - link "Travel Guides" [ref=e435] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/travel-guides.html
+            - listitem [ref=e436]:
+              - link "Check PNR Status" [ref=e437] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/railways/pnr-status/
+            - listitem [ref=e438]:
+              - link "EMT PRO" [ref=e439] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/emtpro
+            - listitem [ref=e440]:
+              - link "Activities" [ref=e441] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/activities/
+            - listitem [ref=e442]:
+              - link "Travel Updates" [ref=e443] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/travel-updates.html
+            - listitem [ref=e444]:
+              - link "Corporate travel" [ref=e445] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/corporate
+            - listitem [ref=e446]:
+              - link "Blog" [ref=e447] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/blog/
+            - listitem [ref=e448]:
+              - link "Flight Check-in" [ref=e449] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/flights/web-check-in/
+            - listitem [ref=e450]:
+              - link "VIP Cabs" [ref=e451] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/bookvipcabs.html
+      - generic [ref=e452]:
+        - generic [ref=e453]:
+          - generic:
+            - img "EaseMyTrip.com"
+          - paragraph [ref=e455]: EaseMyTrip offers 'End to End' travel solutions including air tickets for more than 400 international and domestic airlines, hotel bookings for nearly 1 million hotels in India and abroad, cab booking with 4000+ cab operators, bus tickets with 2000+ bus operators, and railway tickets in India for all major cities.
+        - generic [ref=e456]:
+          - generic [ref=e457]: DOWNLOAD EASEMYTRIP APP
+          - generic [ref=e459]:
+            - link "Download on Android" [ref=e461] [cursor=pointer]:
+              - /url: //play.google.com/store/apps/details?id=com.easemytrip.android
+              - img "Download on Android" [ref=e462]
+            - link "Download on IOS" [ref=e464] [cursor=pointer]:
+              - /url: https://itunes.apple.com/in/app/easemytrip-flight-booking/id1053030595?mt=8
+              - img "Download on IOS"
+        - generic [ref=e465]:
+          - generic [ref=e466]: SCAN QR CODE
+          - generic:
+            - generic:
+              - img
+    - generic [ref=e468]:
+      - generic [ref=e469]: Copyright © 2026 EaseMyTrip
+      - img [ref=e471]
+```

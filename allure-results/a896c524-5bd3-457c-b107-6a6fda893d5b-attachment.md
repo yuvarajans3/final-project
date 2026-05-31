@@ -1,0 +1,1276 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: scenario2.spec.ts >> Scenario 2 - Gift Card Purchase >> Test Case 2 - Submit and Error Message Validation
+- Location: tests\scenario2.spec.ts:25:7
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+```
+Error: page.goto: Test timeout of 30000ms exceeded.
+Call log:
+  - navigating to "https://www.easemytrip.com/", waiting until "load"
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - generic [ref=e4]:
+        - link "easemytrip.com" [ref=e6] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/
+        - generic [ref=e8]:
+          - generic [ref=e12] [cursor=pointer]:
+            - text: EMTMate
+            - generic [ref=e13]: Agent travel solution
+          - generic [ref=e17] [cursor=pointer]:
+            - text: EMTDesk
+            - generic [ref=e18]: Corporate travel program
+          - generic [ref=e22] [cursor=pointer]:
+            - text: EMTRoyale
+            - generic [ref=e23]: For Prime Members
+          - generic [ref=e27] [cursor=pointer]:
+            - text: Explore Bharat
+            - generic [ref=e28]: A Tour to India
+          - generic [ref=e32] [cursor=pointer]:
+            - text: Join EMTPro
+            - generic [ref=e34]: Enjoy More Benefits
+          - generic [ref=e35]:
+            - generic [ref=e36]:
+              - generic [ref=e37] [cursor=pointer]:
+                - generic:
+                  - generic [ref=e42]:
+                    - generic [ref=e43]: Call Support
+                    - 'link "Tel : 011 - 43131313, 43030303" [ref=e44]':
+                      - /url: tel:011 - 43131313, 43030303
+                  - generic [ref=e47]:
+                    - generic [ref=e48]: Mail Support
+                    - link "Care@easemytrip.com" [ref=e49]:
+                      - /url: mailto:care@easemytrip.com
+              - generic [ref=e51] [cursor=pointer]:
+                - img "Flag" [ref=e53]
+                - generic [ref=e54]: India
+              - img "Toggle contrast mode" [ref=e58] [cursor=pointer]
+            - generic [ref=e59] [cursor=pointer]:
+              - generic [ref=e60]: Login or Signup
+              - generic:
+                - generic [ref=e63]:
+                  - generic [ref=e64]: Customer Login
+                  - generic [ref=e65]: Login & check bookings
+                - link "Corporate Travel Login corporate account" [ref=e66]:
+                  - /url: https://www.easemytrip.com/corporate/
+                  - generic [ref=e68]:
+                    - generic [ref=e69]: Corporate Travel
+                    - generic [ref=e70]: Login corporate account
+                - link "Agent Login Login your agent account" [ref=e71]:
+                  - /url: https://www.easemytrip.com/agents
+                  - generic [ref=e73]:
+                    - generic [ref=e74]: Agent Login
+                    - generic [ref=e75]: Login your agent account
+                - link "My Booking Manage your bookings here" [ref=e76]:
+                  - /url: https://mybookings.easemytrip.com/
+                  - generic [ref=e78]:
+                    - generic [ref=e79]: My Booking
+                    - generic [ref=e80]: Manage your bookings here
+            - generic: ₹ ₹
+      - list [ref=e84]:
+        - listitem [ref=e85]:
+          - link "Flights" [ref=e86] [cursor=pointer]:
+            - /url: /flights.html
+            - generic [ref=e88]: Flights
+        - listitem [ref=e89]:
+          - link "Hotels" [ref=e90] [cursor=pointer]:
+            - /url: /hotels/
+            - generic [ref=e92]: Hotels
+        - listitem [ref=e93]:
+          - link "Trains" [ref=e94] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/railways/
+            - generic [ref=e96]: Trains
+        - listitem [ref=e97]:
+          - link "Bus" [ref=e98] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/bus/
+            - generic [ref=e100]: Bus
+        - listitem [ref=e101]:
+          - link "Holidays" [ref=e102] [cursor=pointer]:
+            - /url: /holidays/
+            - generic [ref=e104]: Holidays
+        - listitem [ref=e105]:
+          - link "Cabs" [ref=e106] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/cabs/
+            - generic [ref=e108]: Cabs
+        - listitem [ref=e109]:
+          - link "ACTIVITIES" [ref=e110] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/activities/
+            - generic [ref=e112]: ACTIVITIES
+        - listitem [ref=e113]:
+          - link "Visa" [ref=e114] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/visa-booking/
+            - generic [ref=e116]: Visa
+        - listitem [ref=e117] [cursor=pointer]:
+          - generic [ref=e120]: More
+          - generic:
+            - link "Monuments Majestic Monuments of India" [ref=e121]:
+              - /url: https://www.easemytrip.com/monuments/
+              - generic [ref=e123]:
+                - generic [ref=e124]: Monuments
+                - generic [ref=e126]: Majestic Monuments of India
+            - link "EaseMyTrip Cards Apply now to get Rewards" [ref=e127]:
+              - /url: https://www.emtcards.in/
+              - generic [ref=e129]:
+                - generic [ref=e130]: EaseMyTrip Cards
+                - generic [ref=e131]: Apply now to get Rewards
+            - link "EasyEloped For Romantic Getaways" [ref=e132]:
+              - /url: https://www.easyeloped.com/
+              - generic [ref=e134]:
+                - generic [ref=e135]: EasyEloped
+                - generic [ref=e136]: For Romantic Getaways
+            - link "EasyDarshan Spiritual Tours in India" [ref=e137]:
+              - /url: https://www.easydarshan.com/
+              - generic [ref=e139]:
+                - generic [ref=e140]: EasyDarshan
+                - generic [ref=e141]: Spiritual Tours in India
+            - link "Badrinath For Divine Blessings" [ref=e142]:
+              - /url: https://www.badrinath.com/
+              - generic [ref=e144]:
+                - generic [ref=e145]: Badrinath
+                - generic [ref=e146]: For Divine Blessings
+            - link "Airport Experience Enjoy airport service" [ref=e147]:
+              - /url: https://www.easemytrip.com/airport-experience.html
+              - generic [ref=e149]:
+                - generic [ref=e150]: Airport Experience
+                - generic [ref=e151]: Enjoy airport service
+            - link "Gift Card Buy giftcards here" [ref=e152]:
+              - /url: https://www.easemytrip.com/giftcard/
+              - generic [ref=e154]:
+                - generic [ref=e155]: Gift Card
+                - generic [ref=e156]: Buy giftcards here
+            - link "EaseMy Check Best latest offers" [ref=e157]:
+              - /url: https://www.easemytrip.com/deals.html
+              - generic [ref=e159]:
+                - generic [ref=e160]: EaseMy
+                - generic [ref=e161]: Check Best latest offers
+      - navigation [ref=e162]:
+        - generic [ref=e163]:
+          - generic [ref=e164] [cursor=pointer]: ✖
+          - img "Logo" [ref=e166] [cursor=pointer]
+        - list [ref=e167]
+  - generic [ref=e171]:
+    - generic [ref=e172]:
+      - tablist "Filter by trip type" [ref=e173]:
+        - tab "One Way" [ref=e174] [cursor=pointer]
+        - tab "Round Trip" [ref=e175] [cursor=pointer]
+        - tab "Multicity" [ref=e176] [cursor=pointer]
+      - heading "Search Lowest Price" [level=1] [ref=e177]
+    - generic [ref=e179]:
+      - generic [ref=e181] [cursor=pointer]:
+        - paragraph [ref=e182]: From
+        - textbox "From" [ref=e183]: Delhi
+        - paragraph [ref=e184]: "[DEL] Indira Gandhi International Airport"
+      - generic [ref=e187] [cursor=pointer]:
+        - paragraph [ref=e188]: To
+        - textbox "To" [ref=e189]: Mumbai
+        - paragraph [ref=e190]: "[BOM] Chhatrapati Shivaji International Airport"
+      - generic [ref=e192] [cursor=pointer]:
+        - paragraph [ref=e193]: Departure Date
+        - textbox "Departure" [ref=e194]
+        - paragraph [ref=e195]:
+          - img "Calender" [ref=e196]
+        - paragraph
+      - generic [ref=e198] [cursor=pointer]:
+        - paragraph [ref=e199]: Return Date
+        - textbox "Return" [ref=e200]
+        - paragraph [ref=e201]:
+          - text: Book a round trip
+          - text: to save more
+        - paragraph [ref=e202]:
+          - img "Calender" [ref=e203]
+        - paragraph
+      - generic [ref=e205] [cursor=pointer]:
+        - paragraph [ref=e206]: Traveller & Class
+        - paragraph [ref=e207]:
+          - generic [ref=e208]: "1"
+          - generic [ref=e209]: Traveller
+        - paragraph [ref=e211]: Economy
+      - button "Search" [ref=e213] [cursor=pointer]
+    - navigation [ref=e214]:
+      - generic [ref=e215]: "Special Fares (Optional):"
+      - list [ref=e216]:
+        - listitem [ref=e217]:
+          - generic [ref=e218] [cursor=pointer]:
+            - text: EaseMyTrip Corporate
+            - text: Enjoy Up to 15% more savings
+            - checkbox "EaseMyTrip Corporate Enjoy Up to 15% more savings" [ref=e219]
+        - listitem [ref=e221]:
+          - generic [ref=e222] [cursor=pointer]:
+            - text: Defence Forces
+            - text: Up to ₹600 Off
+            - checkbox "Defence Forces Up to ₹600 Off" [ref=e223]
+        - listitem [ref=e225]:
+          - generic [ref=e226] [cursor=pointer]:
+            - text: Students
+            - text: Extra baggage, discount
+            - checkbox "Students Extra baggage, discount" [ref=e227]
+        - listitem [ref=e229]:
+          - generic [ref=e230] [cursor=pointer]:
+            - text: Senior Citizens
+            - text: Up to ₹600 Off
+            - checkbox "Senior Citizens Up to ₹600 Off" [ref=e231]
+        - listitem [ref=e233]:
+          - generic [ref=e234] [cursor=pointer]:
+            - text: Doctors Nurses
+            - text: Up to ₹600 Off
+            - checkbox "Doctors Nurses Up to ₹600 Off" [ref=e235]
+  - generic [ref=e238]:
+    - generic [ref=e239]: Discover More
+    - list [ref=e240]:
+      - listitem [ref=e241]:
+        - link "Best Flight Deals" [ref=e242] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/offers/flights.html
+          - generic [ref=e244]: Best Flight Deals
+      - listitem [ref=e245]:
+        - link "Monuments" [ref=e246] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/monuments/
+          - generic [ref=e248]: Monuments
+      - listitem [ref=e249]:
+        - link "Metro" [ref=e250] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/metro/
+          - generic [ref=e252]: Metro
+      - listitem [ref=e253]:
+        - link "Gift Cards" [ref=e254] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/giftcard/
+          - generic [ref=e256]: Gift Cards
+      - listitem [ref=e257]:
+        - link "EMT Cards" [ref=e258] [cursor=pointer]:
+          - /url: https://www.emtcards.in/
+          - generic [ref=e260]: EMT Cards
+      - listitem [ref=e261]:
+        - link "Forex Cash & Cards" [ref=e262] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/forex-cash-cards.html
+          - generic [ref=e264]: Forex Cash & Cards
+      - listitem [ref=e265]:
+        - link "EMT Airport Experience" [ref=e266] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/airport-experience.html?new
+          - generic [ref=e268]: EMT Airport Experience
+  - generic [ref=e272]:
+    - generic [ref=e273]:
+      - generic [ref=e275]: Exclusive Offers
+      - tablist "Filter offers by product" [ref=e276]:
+        - tab "Best Offers" [ref=e277] [cursor=pointer]
+        - tab "Bank Offers" [ref=e278] [cursor=pointer]: Bank Offers
+        - tab "Flight" [ref=e279] [cursor=pointer]: Flight
+        - tab "Hotel" [ref=e280] [cursor=pointer]: Hotel
+        - tab "Bus" [ref=e281] [cursor=pointer]: Bus
+        - tab "Holidays" [ref=e282] [cursor=pointer]: Holidays
+        - tab "Cabs" [ref=e283] [cursor=pointer]: Cabs
+        - link "View all" [ref=e284] [cursor=pointer]:
+          - /url: https://www.easemytrip.com/deals.html
+          - text: View All Offers
+    - generic [ref=e287]:
+      - generic [ref=e288]:
+        - group "1 / 24" [ref=e289]:
+          - link "Exclusive Deals for Student Travellers EMT Offers Special student discounts and extra baggage allowance on popular international airlines Book Now" [ref=e290] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/student-offer.html
+            - generic [ref=e291]:
+              - generic [ref=e292]:
+                - generic [ref=e293]: Exclusive Deals for
+                - generic [ref=e294]: Student Travellers
+              - img "EMT Offers" [ref=e296]
+            - generic [ref=e297]: Special student discounts and extra baggage allowance on popular international airlines
+            - generic [ref=e298]: Book Now
+        - group "2 / 24" [ref=e299]:
+          - link "Introducing Lowest Price Guarantee On Hotel Double Refund Find Better Hotel Price Anywhere Else & Get Double Refund on the Price Difference Book Now" [ref=e300] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/deals/lowest-price-guarantee/
+            - generic [ref=e301]:
+              - generic [ref=e302]:
+                - generic [ref=e303]: Introducing
+                - generic [ref=e304]: Lowest Price Guarantee
+                - generic [ref=e305]: On Hotel
+              - img "Double Refund" [ref=e307]
+            - generic [ref=e308]: Find Better Hotel Price Anywhere Else & Get Double Refund on the Price Difference
+            - generic [ref=e309]: Book Now
+        - group "3 / 24" [ref=e310]:
+          - link "Earn up to Rs. 2000 with Invite & Earn Invite & Earn Now Earn Money by Inviting Your Friends to EaseMyTrip Up to Rs. 2000 Inviting Now" [ref=e311] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/refer
+            - generic [ref=e312]:
+              - generic [ref=e313]:
+                - generic [ref=e314]: Earn up to Rs. 2000 with
+                - generic [ref=e315]: Invite & Earn
+              - img "Invite & Earn" [ref=e317]
+            - generic [ref=e318]: Now Earn Money by Inviting Your Friends to EaseMyTrip Up to Rs. 2000
+            - generic [ref=e319]: Inviting Now
+        - group "4 / 24" [ref=e320]:
+          - 'link "New User Deal on First Flight Use Code: EMTFIRST Copy Code First Booking Register and Get Discount on Booking First Flight with Us Valid till: 31st May 2026" [ref=e321] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/new-user.html?CouponCode=emtfirst
+            - generic [ref=e322]:
+              - generic [ref=e323]:
+                - generic [ref=e324]: New User Deal on
+                - generic [ref=e325]: First Flight
+                - generic [ref=e327]:
+                  - generic [ref=e328]: "Use Code:"
+                  - generic [ref=e329]:
+                    - generic [ref=e330]: EMTFIRST
+                    - img "Copy Code" [ref=e332]
+              - img "First Booking" [ref=e334]
+            - generic [ref=e335]: Register and Get Discount on Booking First Flight with Us
+            - generic [ref=e336]: "Valid till: 31st May 2026"
+        - group "5 / 24" [ref=e337]:
+          - 'link "Discover Bharat the world can wait. Use Code: EMTBHARAT Copy Code Sale Enjoy INR 500 OFF* on Domestic Flights & Save 15% on Hotels & Holidays Across India Valid till: 31st May 2026" [ref=e338] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/discoverbharat.html
+            - generic [ref=e339]:
+              - generic [ref=e340]:
+                - generic [ref=e341]: Discover Bharat
+                - generic [ref=e342]: the world can wait.
+                - generic [ref=e344]:
+                  - generic [ref=e345]: "Use Code:"
+                  - generic [ref=e346]:
+                    - generic [ref=e347]: EMTBHARAT
+                    - img "Copy Code" [ref=e349]
+              - img "Sale" [ref=e351]
+            - generic [ref=e352]: Enjoy INR 500 OFF* on Domestic Flights & Save 15% on Hotels & Holidays Across India
+            - generic [ref=e353]: "Valid till: 31st May 2026"
+        - group "6 / 24" [ref=e354]:
+          - 'link "Great Connections Fest by IndiGo Airlines Air India Express Enjoy Connecting Flights Across the IndiGo Airlines Network at Fares Starting from INR 3,999* Valid till: 15th May 2026" [ref=e355] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/indigo-new.html
+            - generic [ref=e356]:
+              - generic [ref=e357]:
+                - generic [ref=e358]: Great Connections Fest by
+                - generic [ref=e359]: IndiGo Airlines
+              - img "Air India Express" [ref=e361]
+            - generic [ref=e362]: Enjoy Connecting Flights Across the IndiGo Airlines Network at Fares Starting from INR 3,999*
+            - generic [ref=e363]: "Valid till: 15th May 2026"
+        - group "7 / 24" [ref=e364]:
+          - 'link "Enjoy Daily Flights with Air India Express Air India Express Xperience Comfort with 500 Daily Flights to Top Destinations with Air India Express Valid till: 31st May 2026" [ref=e365] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/airindia-express-daily-flight.html
+            - generic [ref=e366]:
+              - generic [ref=e367]:
+                - generic [ref=e368]: Enjoy Daily Flights
+                - generic [ref=e369]: with Air India Express
+              - img "Air India Express" [ref=e371]
+            - generic [ref=e372]: Xperience Comfort with 500 Daily Flights to Top Destinations with Air India Express
+            - generic [ref=e373]: "Valid till: 31st May 2026"
+        - group "8 / 24" [ref=e374]:
+          - link "Switch to Solar & Get Benefits with Terra Rex Solar Now Upgrade to Solar Energy & Get Flat INR 10,000 OFF* on Solar Installation for EaseMyTrip Customer Know more" [ref=e375] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/solar-lead
+            - generic [ref=e376]:
+              - generic [ref=e377]:
+                - generic [ref=e378]: Switch to Solar &
+                - generic [ref=e379]:
+                  - text: Get Benefits with
+                  - text: Terra Rex
+              - img "Solar" [ref=e381]
+            - generic [ref=e382]: Now Upgrade to Solar Energy & Get Flat INR 10,000 OFF* on Solar Installation for EaseMyTrip Customer
+            - generic [ref=e383]: Know more
+        - group "9 / 24" [ref=e384]:
+          - 'link "Fly Mumbai to Tokyo with Air India Sale Enjoy Non-Stop 4X Weekly Flights from Mumbai to Tokyo (Haneda) with Air India Travel Period: From 15th Jun 2026" [ref=e385] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/air-india-route-network.html
+            - generic [ref=e386]:
+              - generic [ref=e387]:
+                - generic [ref=e388]: Fly Mumbai to Tokyo
+                - generic [ref=e389]: with Air India
+              - img "Sale" [ref=e391]
+            - generic [ref=e392]: Enjoy Non-Stop 4X Weekly Flights from Mumbai to Tokyo (Haneda) with Air India
+            - generic [ref=e393]: "Travel Period: From 15th Jun 2026"
+        - group "10 / 24" [ref=e394]:
+          - 'link "Book Flights with No Convenience Fee* Use Code: EMTNCF Copy Code Sale Enjoy Travelling to Your Favourite Destination with No Convenience Fee* Valid till: 31st May 2026" [ref=e395] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/no-convenience-fee.html
+            - generic [ref=e396]:
+              - generic [ref=e397]:
+                - generic [ref=e398]: Book Flights with
+                - generic [ref=e399]: No Convenience Fee*
+                - generic [ref=e401]:
+                  - generic [ref=e402]: "Use Code:"
+                  - generic [ref=e403]:
+                    - generic [ref=e404]: EMTNCF
+                    - img "Copy Code" [ref=e406]
+              - img "Sale" [ref=e408]
+            - generic [ref=e409]: Enjoy Travelling to Your Favourite Destination with No Convenience Fee*
+            - generic [ref=e410]: "Valid till: 31st May 2026"
+        - group "11 / 24" [ref=e411]:
+          - 'link "Unbeatable Deal on ITA Airways Sale Fly to Europe, the UK, USA & Canada with ITA Airways and Grab Up to 10% OFF* Valid till: 31st Dec 2026" [ref=e412] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/ita-airways.html
+            - generic [ref=e413]:
+              - generic [ref=e414]:
+                - generic [ref=e415]: Unbeatable Deal on
+                - generic [ref=e416]: ITA Airways
+              - img "Sale" [ref=e418]
+            - generic [ref=e419]: Fly to Europe, the UK, USA & Canada with ITA Airways and Grab Up to 10% OFF*
+            - generic [ref=e420]: "Valid till: 31st Dec 2026"
+        - group "12 / 24" [ref=e421]:
+          - 'link "Non-Stop Flights with IndiGo Airlines Sale Enjoy Non-Stop Flights Between Delhi-Kathmandu and Delhi-Colombo Travel Period: from 29th Mar 2026" [ref=e422] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/indigo-direct-flights.html
+            - generic [ref=e423]:
+              - generic [ref=e424]:
+                - generic [ref=e425]: Non-Stop Flights with
+                - generic [ref=e426]: IndiGo Airlines
+              - img "Sale" [ref=e428]
+            - generic [ref=e429]: Enjoy Non-Stop Flights Between Delhi-Kathmandu and Delhi-Colombo
+            - generic [ref=e430]: "Travel Period: from 29th Mar 2026"
+        - group "13 / 24" [ref=e431]:
+          - 'link "Special Deals on J&K Mastercard Use Code: EMTJKMC Copy Code Enjoy Incredible Travel Discounts with J&K Mastercard Debit & Credit Card EMI Valid till: 31st May, 2026" [ref=e432] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/j-and-k-bank-cards.html
+            - generic [ref=e433]:
+              - generic [ref=e434]:
+                - generic [ref=e435]: Special Deals on
+                - generic [ref=e436]: J&K Mastercard
+                - generic [ref=e438]:
+                  - generic [ref=e439]: "Use Code:"
+                  - generic [ref=e440]:
+                    - generic [ref=e441]: EMTJKMC
+                    - img "Copy Code" [ref=e443]
+              - img [ref=e445]
+            - generic [ref=e446]: Enjoy Incredible Travel Discounts with J&K Mastercard Debit & Credit Card EMI
+            - generic [ref=e447]: "Valid till: 31st May, 2026"
+        - group "14 / 24" [ref=e448]:
+          - link "Grab Special Deals on Lufthansa & SWISS Airlines Sale Enjoy Up to 15% OFF* on Flight Bookings with Lufthansa & SWISS Airlines BOOK NOW" [ref=e449] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/offers/lufthansa-airlines.html
+            - generic [ref=e450]:
+              - generic [ref=e451]:
+                - generic [ref=e452]: Grab Special Deals on
+                - generic [ref=e453]: Lufthansa & SWISS Airlines
+              - img "Sale" [ref=e455]
+            - generic [ref=e456]: Enjoy Up to 15% OFF* on Flight Bookings with Lufthansa & SWISS Airlines
+            - generic [ref=e457]: BOOK NOW
+        - group "15 / 24" [ref=e458]:
+          - link "Protect Baggage with Blue Ribbon Bags Sale Protect your checked-in baggage with EaseMyTrip's Blue Ribbon Protection. Know More" [ref=e459] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/deals/blue-ribbon/
+            - generic [ref=e460]:
+              - generic [ref=e461]:
+                - generic [ref=e462]: Protect Baggage with
+                - generic [ref=e463]:
+                  - text: Blue Ribbon
+                  - text: Bags
+              - img "Sale" [ref=e465]
+            - generic [ref=e466]: Protect your checked-in baggage with EaseMyTrip's Blue Ribbon Protection.
+            - generic [ref=e467]: Know More
+        - group "16 / 24" [ref=e468]:
+          - 'link "Best Deals for Your International Travel Use Code: INTEMT Copy Code EMT Offers Best Deals on Airlines like EGYPTAIR, ITA Airways, British Airways, KLM and many more. Book Now" [ref=e469] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/deals/airlines-sale/
+            - generic [ref=e470]:
+              - generic [ref=e471]:
+                - generic [ref=e472]: Best Deals for Your
+                - generic [ref=e473]: International Travel
+                - generic [ref=e475]:
+                  - generic [ref=e476]: "Use Code:"
+                  - generic [ref=e477]:
+                    - generic [ref=e478]: INTEMT
+                    - img "Copy Code" [ref=e480]
+              - img "EMT Offers" [ref=e482]
+            - generic [ref=e483]: Best Deals on Airlines like EGYPTAIR, ITA Airways, British Airways, KLM and many more.
+            - generic [ref=e484]: Book Now
+        - group "17 / 24" [ref=e485]:
+          - link "Exclusive Deals for Student Travellers EMT Offers Special student discounts and extra baggage allowance on popular international airlines Book Now" [ref=e486] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/student-offer.html
+            - generic [ref=e487]:
+              - generic [ref=e488]:
+                - generic [ref=e489]: Exclusive Deals for
+                - generic [ref=e490]: Student Travellers
+              - img "EMT Offers" [ref=e492]
+            - generic [ref=e493]: Special student discounts and extra baggage allowance on popular international airlines
+            - generic [ref=e494]: Book Now
+        - group "18 / 24" [ref=e495]:
+          - link "Introducing Lowest Price Guarantee On Hotel Double Refund Find Better Hotel Price Anywhere Else & Get Double Refund on the Price Difference Book Now" [ref=e496] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/deals/lowest-price-guarantee/
+            - generic [ref=e497]:
+              - generic [ref=e498]:
+                - generic [ref=e499]: Introducing
+                - generic [ref=e500]: Lowest Price Guarantee
+                - generic [ref=e501]: On Hotel
+              - img "Double Refund" [ref=e503]
+            - generic [ref=e504]: Find Better Hotel Price Anywhere Else & Get Double Refund on the Price Difference
+            - generic [ref=e505]: Book Now
+        - group "19 / 24" [ref=e506]:
+          - link "Earn up to Rs. 2000 with Invite & Earn Invite & Earn Now Earn Money by Inviting Your Friends to EaseMyTrip Up to Rs. 2000 Inviting Now" [ref=e507] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/refer
+            - generic [ref=e508]:
+              - generic [ref=e509]:
+                - generic [ref=e510]: Earn up to Rs. 2000 with
+                - generic [ref=e511]: Invite & Earn
+              - img "Invite & Earn" [ref=e513]
+            - generic [ref=e514]: Now Earn Money by Inviting Your Friends to EaseMyTrip Up to Rs. 2000
+            - generic [ref=e515]: Inviting Now
+        - group "20 / 24" [ref=e516]:
+          - 'link "New User Deal on First Flight Use Code: EMTFIRST Copy Code First Booking Register and Get Discount on Booking First Flight with Us Valid till: 31st May 2026" [ref=e517] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/new-user.html?CouponCode=emtfirst
+            - generic [ref=e518]:
+              - generic [ref=e519]:
+                - generic [ref=e520]: New User Deal on
+                - generic [ref=e521]: First Flight
+                - generic [ref=e523]:
+                  - generic [ref=e524]: "Use Code:"
+                  - generic [ref=e525]:
+                    - generic [ref=e526]: EMTFIRST
+                    - img "Copy Code" [ref=e528]
+              - img "First Booking" [ref=e530]
+            - generic [ref=e531]: Register and Get Discount on Booking First Flight with Us
+            - generic [ref=e532]: "Valid till: 31st May 2026"
+        - group "21 / 24" [ref=e533]:
+          - 'link "Discover Bharat the world can wait. Use Code: EMTBHARAT Copy Code Sale Enjoy INR 500 OFF* on Domestic Flights & Save 15% on Hotels & Holidays Across India Valid till: 31st May 2026" [ref=e534] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/discoverbharat.html
+            - generic [ref=e535]:
+              - generic [ref=e536]:
+                - generic [ref=e537]: Discover Bharat
+                - generic [ref=e538]: the world can wait.
+                - generic [ref=e540]:
+                  - generic [ref=e541]: "Use Code:"
+                  - generic [ref=e542]:
+                    - generic [ref=e543]: EMTBHARAT
+                    - img "Copy Code" [ref=e545]
+              - img "Sale" [ref=e547]
+            - generic [ref=e548]: Enjoy INR 500 OFF* on Domestic Flights & Save 15% on Hotels & Holidays Across India
+            - generic [ref=e549]: "Valid till: 31st May 2026"
+        - group "22 / 24" [ref=e550]:
+          - 'link "Great Connections Fest by IndiGo Airlines Air India Express Enjoy Connecting Flights Across the IndiGo Airlines Network at Fares Starting from INR 3,999* Valid till: 15th May 2026" [ref=e551] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/indigo-new.html
+            - generic [ref=e552]:
+              - generic [ref=e553]:
+                - generic [ref=e554]: Great Connections Fest by
+                - generic [ref=e555]: IndiGo Airlines
+              - img "Air India Express" [ref=e557]
+            - generic [ref=e558]: Enjoy Connecting Flights Across the IndiGo Airlines Network at Fares Starting from INR 3,999*
+            - generic [ref=e559]: "Valid till: 15th May 2026"
+        - group "23 / 24" [ref=e560]:
+          - 'link "Enjoy Daily Flights with Air India Express Air India Express Xperience Comfort with 500 Daily Flights to Top Destinations with Air India Express Valid till: 31st May 2026" [ref=e561] [cursor=pointer]':
+            - /url: https://www.easemytrip.com/offers/airindia-express-daily-flight.html
+            - generic [ref=e562]:
+              - generic [ref=e563]:
+                - generic [ref=e564]: Enjoy Daily Flights
+                - generic [ref=e565]: with Air India Express
+              - img "Air India Express" [ref=e567]
+            - generic [ref=e568]: Xperience Comfort with 500 Daily Flights to Top Destinations with Air India Express
+            - generic [ref=e569]: "Valid till: 31st May 2026"
+        - group "24 / 24" [ref=e570]:
+          - link "Switch to Solar & Get Benefits with Terra Rex Solar Now Upgrade to Solar Energy & Get Flat INR 10,000 OFF* on Solar Installation for EaseMyTrip Customer Know more" [ref=e571] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/solar-lead
+            - generic [ref=e572]:
+              - generic [ref=e573]:
+                - generic [ref=e574]: Switch to Solar &
+                - generic [ref=e575]:
+                  - text: Get Benefits with
+                  - text: Terra Rex
+              - img "Solar" [ref=e577]
+            - generic [ref=e578]: Now Upgrade to Solar Energy & Get Flat INR 10,000 OFF* on Solar Installation for EaseMyTrip Customer
+            - generic [ref=e579]: Know more
+      - button "Next slide" [ref=e580] [cursor=pointer]
+      - button "Previous slide" [ref=e581] [cursor=pointer]
+  - generic [ref=e582]:
+    - button "Previous slide" [ref=e583] [cursor=pointer]
+    - generic [ref=e585]:
+      - link "Addons" [ref=e586] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/flights/add-ons/
+        - img "Addons" [ref=e587]
+      - link "EMT Foundation" [ref=e588] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/emtfoundation
+        - img "EMT Foundation" [ref=e589]
+      - link "Addons" [ref=e590] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/flights/add-ons/
+        - img "Addons" [ref=e591]
+    - button "Next slide" [ref=e592] [cursor=pointer]
+  - generic [ref=e594]:
+    - generic [ref=e596]: Our Airline Partners
+    - generic [ref=e597]:
+      - link "Air India" [ref=e598] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/flights/airline/air-india/
+        - img [ref=e599]
+        - generic [ref=e600]:
+          - text: Air India
+          - img [ref=e601]
+      - link "Malaysia Airlines" [ref=e603] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/flights/airline/malaysia-airlines/
+        - img [ref=e604]
+        - generic [ref=e605]:
+          - text: Malaysia Airlines
+          - img [ref=e606]
+      - link "Gulf Air" [ref=e608] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/flights/airline/gulf-air/
+        - img [ref=e609]
+        - generic [ref=e610]:
+          - text: Gulf Air
+          - img [ref=e611]
+  - generic [ref=e613]:
+    - generic [ref=e614]:
+      - generic [ref=e616]: Top Flight Routes
+      - generic [ref=e617]:
+        - link "Top Route Chennai Flight Mumbai MAA-BOM" [ref=e618] [cursor=pointer]:
+          - /url: https://flight.easemytrip.com/FlightList/Index?org=MAA-Chennai, India ,&dept=BOM-Mumbai, India ,&adt=1&chd=0&inf=0&cabin=0&airline=Any&deptDT=19/05/2026&arrDT=undefined&isOneway=true&isDomestic=false
+          - img "Top Route" [ref=e620]
+          - generic [ref=e621]:
+            - generic [ref=e622]:
+              - text: Chennai
+              - img "Flight" [ref=e624]
+              - text: Mumbai
+            - generic [ref=e625]: MAA-BOM
+        - link "Top Route Delhi Flight Ahmedabad DEL-AMD" [ref=e626] [cursor=pointer]:
+          - /url: https://flight.easemytrip.com/FlightList/Index?org=DEL-Delhi, India ,&dept=AMD-Ahmedabad, India ,&adt=1&chd=0&inf=0&cabin=0&airline=Any&deptDT=19/05/2026&arrDT=undefined&isOneway=true&isDomestic=false
+          - img "Top Route" [ref=e628]
+          - generic [ref=e629]:
+            - generic [ref=e630]:
+              - text: Delhi
+              - img "Flight" [ref=e632]
+              - text: Ahmedabad
+            - generic [ref=e633]: DEL-AMD
+        - link "Top Route Delhi Flight Lucknow DEL-LKO" [ref=e634] [cursor=pointer]:
+          - /url: https://flight.easemytrip.com/FlightList/Index?org=DEL-Delhi, India ,&dept=LKO-Lucknow, India ,&adt=1&chd=0&inf=0&cabin=0&airline=Any&deptDT=19/05/2026&arrDT=undefined&isOneway=true&isDomestic=false
+          - img "Top Route" [ref=e636]
+          - generic [ref=e637]:
+            - generic [ref=e638]:
+              - text: Delhi
+              - img "Flight" [ref=e640]
+              - text: Lucknow
+            - generic [ref=e641]: DEL-LKO
+        - link "Top Route Mumbai Flight Chennai BOM-MAA" [ref=e642] [cursor=pointer]:
+          - /url: https://flight.easemytrip.com/FlightList/Index?org=BOM-Mumbai, India ,&dept=MAA-Chennai, India ,&adt=1&chd=0&inf=0&cabin=0&airline=Any&deptDT=19/05/2026&arrDT=undefined&isOneway=true&isDomestic=false
+          - img "Top Route" [ref=e644]
+          - generic [ref=e645]:
+            - generic [ref=e646]:
+              - text: Mumbai
+              - img "Flight" [ref=e648]
+              - text: Chennai
+            - generic [ref=e649]: BOM-MAA
+        - link "Top Route Mumbai Flight Dubai BOM-DXB" [ref=e650] [cursor=pointer]:
+          - /url: https://flight.easemytrip.com/FlightList/Index?org=BOM-Mumbai, India ,&dept=DXB-Dubai, United Arab Emirates ,&adt=1&chd=0&inf=0&cabin=0&airline=Any&deptDT=19/05/2026&arrDT=undefined&isOneway=true&isDomestic=false
+          - img "Top Route" [ref=e652]
+          - generic [ref=e653]:
+            - generic [ref=e654]:
+              - text: Mumbai
+              - img "Flight" [ref=e656]
+              - text: Dubai
+            - generic [ref=e657]: BOM-DXB
+        - link "Top Route Mumbai Flight Kolkata BOM-CCU" [ref=e658] [cursor=pointer]:
+          - /url: https://flight.easemytrip.com/FlightList/Index?org=BOM-Mumbai, India ,&dept=CCU-Kolkata, India ,&adt=1&chd=0&inf=0&cabin=0&airline=Any&deptDT=19/05/2026&arrDT=undefined&isOneway=true&isDomestic=false
+          - img "Top Route" [ref=e660]
+          - generic [ref=e661]:
+            - generic [ref=e662]:
+              - text: Mumbai
+              - img "Flight" [ref=e664]
+              - text: Kolkata
+            - generic [ref=e665]: BOM-CCU
+        - link "Top Route Hyderabad Flight Bangalore HYD-BLR" [ref=e666] [cursor=pointer]:
+          - /url: https://flight.easemytrip.com/FlightList/Index?org=HYD-Hyderabad, India ,&dept=BLR-Bangalore, India ,&adt=1&chd=0&inf=0&cabin=0&airline=Any&deptDT=19/05/2026&arrDT=undefined&isOneway=true&isDomestic=false
+          - img "Top Route" [ref=e668]
+          - generic [ref=e669]:
+            - generic [ref=e670]:
+              - text: Hyderabad
+              - img "Flight" [ref=e672]
+              - text: Bangalore
+            - generic [ref=e673]: HYD-BLR
+        - link "Top Route Mumbai Flight Jaipur BOM-JAI" [ref=e674] [cursor=pointer]:
+          - /url: https://flight.easemytrip.com/FlightList/Index?org=BOM-Mumbai, India ,&dept=JAI-Jaipur, India ,&adt=1&chd=0&inf=0&cabin=0&airline=Any&deptDT=19/05/2026&arrDT=undefined&isOneway=true&isDomestic=false
+          - img "Top Route" [ref=e676]
+          - generic [ref=e677]:
+            - generic [ref=e678]:
+              - text: Mumbai
+              - img "Flight" [ref=e680]
+              - text: Jaipur
+            - generic [ref=e681]: BOM-JAI
+        - link "Top Route Delhi Flight Dubai DEL-DXB" [ref=e682] [cursor=pointer]:
+          - /url: https://flight.easemytrip.com/FlightList/Index?org=DEL-Delhi, India ,&dept=DXB-Dubai, United Arab Emirates ,&adt=1&chd=0&inf=0&cabin=0&airline=Any&deptDT=19/05/2026&arrDT=undefined&isOneway=true&isDomestic=false
+          - img "Top Route" [ref=e684]
+          - generic [ref=e685]:
+            - generic [ref=e686]:
+              - text: Delhi
+              - img "Flight" [ref=e688]
+              - text: Dubai
+            - generic [ref=e689]: DEL-DXB
+    - generic [ref=e691]:
+      - generic [ref=e692]:
+        - img "Important Info" [ref=e694]
+        - generic [ref=e695]:
+          - generic [ref=e696]: "Important Info:"
+          - generic [ref=e697]: To cancel/claim refund or reschedule/modify your booking.
+          - link "Click here..." [ref=e699] [cursor=pointer]:
+            - /url: https://mybookings.easemytrip.com/
+      - generic [ref=e700]:
+        - img "Travel Guide" [ref=e702]
+        - generic [ref=e703]:
+          - generic [ref=e704]: Airline Notifications
+          - generic [ref=e705]:
+            - text: Get instant flight updates, notifications and travel alerts from airlines to remain informed
+            - link "Click here..." [ref=e707] [cursor=pointer]:
+              - /url: https://www.easemytrip.com/airlines-daily-updates.html
+  - generic [ref=e709]:
+    - generic [ref=e711]: Trending Tourist Destinations
+    - generic [ref=e712]:
+      - link "Andaman Andaman" [ref=e713] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/holidays/andaman-tours-packages/
+        - img "Andaman" [ref=e715]
+        - generic [ref=e716]: Andaman
+      - link "Kerala Kerala" [ref=e717] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/holidays/kerala-tours-packages/
+        - img "Kerala" [ref=e719]
+        - generic [ref=e720]: Kerala
+      - link "Kashmir Kashmir" [ref=e721] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/holidays/kashmir-tours-packages/
+        - img "Kashmir" [ref=e723]
+        - generic [ref=e724]: Kashmir
+      - link "Jaipur Rajasthan" [ref=e725] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/holidays/rajasthan-tours-packages/
+        - img "Jaipur" [ref=e727]
+        - generic [ref=e728]: Rajasthan
+      - link "Jaipur Bhutan" [ref=e729] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/holidays/bhutan-tours-packages/
+        - img "Jaipur" [ref=e731]
+        - generic [ref=e732]: Bhutan
+      - link "Paris Europe" [ref=e733] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/holidays/europe-tours-packages/
+        - img "Paris" [ref=e735]
+        - generic [ref=e736]: Europe
+      - link "Bali Bali" [ref=e737] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/holidays/bali-tours-packages/
+        - img "Bali" [ref=e739]
+        - generic [ref=e740]: Bali
+      - link "Dubai Dubai" [ref=e741] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/holidays/dubai-tours-packages/
+        - img "Dubai" [ref=e743]
+        - generic [ref=e744]: Dubai
+      - link "Dubai Vietnam" [ref=e745] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/holidays/vietnam-tours-packages/
+        - img "Dubai" [ref=e747]
+        - generic [ref=e748]: Vietnam
+      - link "Dubai Sri Lanka" [ref=e749] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/holidays/sri-lanka-tours-packages/
+        - img "Dubai" [ref=e751]
+        - generic [ref=e752]: Sri Lanka
+  - generic [ref=e754]:
+    - generic [ref=e756]: Favourite places to stay
+    - generic [ref=e757]:
+      - link "Delhi Explore Delhi Hotel" [ref=e758] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/hotels-in-delhi/
+        - generic [ref=e759]: Delhi
+        - generic [ref=e760]: Explore
+        - img "Delhi Hotel" [ref=e762]
+      - link "Mumbai Explore Mumbai Hotel" [ref=e763] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/hotels-in-mumbai/
+        - generic [ref=e764]: Mumbai
+        - generic [ref=e765]: Explore
+        - img "Mumbai Hotel" [ref=e767]
+      - link "Bangalore Explore Bangalore Hotel" [ref=e768] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/hotels-in-bangalore/
+        - generic [ref=e769]: Bangalore
+        - generic [ref=e770]: Explore
+        - img "Bangalore Hotel" [ref=e772]
+      - link "Jaipur Explore Jaipur Hotel" [ref=e773] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/hotels-in-jaipur/
+        - generic [ref=e774]: Jaipur
+        - generic [ref=e775]: Explore
+        - img "Jaipur Hotel" [ref=e777]
+      - link "Chennai Explore Chennai Hotel" [ref=e778] [cursor=pointer]:
+        - /url: https://www.easemytrip.com/hotels/hotels-in-chennai/
+        - generic [ref=e779]: Chennai
+        - generic [ref=e780]: Explore
+        - img "Chennai Hotel" [ref=e782]
+    - link "View All" [ref=e784] [cursor=pointer]:
+      - /url: https://www.easemytrip.com/hotels/
+  - generic [ref=e786]:
+    - generic [ref=e788]: Enjoy Fresh Travel Blogs
+    - generic [ref=e790]:
+      - article [ref=e791]:
+        - generic [ref=e793]: Travel Hotels
+        - generic [ref=e794]:
+          - heading "Best Honeymoon Hotels in 2026" [level=3] [ref=e795]
+          - link "Read More ➞" [ref=e796] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/blog/best-honeymoon-hotels-2026
+      - article [ref=e797]:
+        - generic [ref=e799]: Travel Tips
+        - generic [ref=e800]:
+          - heading "All-Inclusive Vacation Packages 2026 - Best Family Packages" [level=3] [ref=e801]
+          - link "Read More ➞" [ref=e802] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/blog/all-inclusive-vacation-packages-2026-best-family-packages
+      - article [ref=e803]:
+        - generic [ref=e805]: International
+        - generic [ref=e806]:
+          - heading "Top Trekking Destinations for Mountain Hiking & Trekking Trips" [level=3] [ref=e807]
+          - link "Read More ➞" [ref=e808] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/blog/top-trekking-destinations-mountain-hiking-trips
+      - article [ref=e809]:
+        - generic [ref=e811]: International
+        - generic [ref=e812]:
+          - heading "Visa Requirements 2026 - Complete Travel Documents Guide" [level=3] [ref=e813]
+          - link "Read More ➞" [ref=e814] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/blog/visa-requirements-2026-complete-guide
+    - link "View All" [ref=e816] [cursor=pointer]:
+      - /url: https://www.easemytrip.com/blog/
+  - generic [ref=e819]:
+    - generic [ref=e820]:
+      - generic [ref=e821]: Why book with us?
+      - iframe [ref=e824]:
+        - generic [ref=f2e2]:
+          - link "Trustpilot reviews" [ref=f2e3] [cursor=pointer]:
+            - /url: https://www.trustpilot.com/review/easemytrip.com?utm_medium=trustbox&utm_source=MicroCombo
+            - generic [ref=f2e4]: Great
+            - img "3.8 out of 5 star rating on Trustpilot" [ref=f2e9]
+            - generic [ref=f2e29]:
+              - generic [ref=f2e30]:
+                - strong [ref=f2e31]: 21,545
+                - text: reviews on
+              - img "Trustpilot" [ref=f2e35]
+          - generic [ref=f2e39]: Rated Great. 3.8 out of 5. 21545 reviews on Trustpilot
+          - generic [ref=f2e40]: Click to view the company's Trustpilot profile
+    - generic [ref=e825]:
+      - generic [ref=e826]:
+        - img "Easy Booking" [ref=e827]
+        - generic [ref=e828]: Easy Booking
+        - generic [ref=e829]: We offer easy and convenient flight bookings with attractive offers.
+      - generic [ref=e830]:
+        - img "Lowest Price" [ref=e831]
+        - generic [ref=e832]: Lowest Price
+        - generic [ref=e833]: We ensure low rates on hotel reservation, holiday packages and on flight tickets.
+      - generic [ref=e834]:
+        - img "Instant Refund" [ref=e835]
+        - generic [ref=e836]: Instant Refund
+        - generic [ref=e837]: Get instant refunds effortlessly on your travel bookings with us.
+      - generic [ref=e838]:
+        - img "24/7 Support" [ref=e839]
+        - generic [ref=e840]: 24/7 Support
+        - generic [ref=e841]: Get assistance 24/7 on any kind of travel related query. We are happy to assist you.
+      - generic [ref=e842]:
+        - img "Exciting Deals" [ref=e843]
+        - generic [ref=e844]: Exciting Deals
+        - generic [ref=e845]: Enjoy exciting deals on flights, hotels, buses, car rental and tour packages.
+    - iframe [ref=e848]:
+      - generic "Trustpilot reviews. Rated 3.8 out of 5 based on 21,545 reviews on Trustpilot. Showing our 5 star reviews" [ref=f3e2]:
+        - generic [ref=f3e3]:
+          - generic:
+            - button "Carousel scroll left" [disabled]:
+              - generic:
+                - generic:
+                  - img
+          - button "Carousel scroll right" [ref=f3e6] [cursor=pointer]:
+            - img [ref=f3e9]
+          - region "Showing our 5 star reviews" [ref=f3e12]:
+            - list [ref=f3e13]:
+              - listitem [ref=f3e14]:
+                - generic [ref=f3e15]:
+                  - img "5 out of 5 star rating on Trustpilot" [ref=f3e20]
+                  - link "Verified review. Click to learn more about review types" [ref=f3e42] [cursor=pointer]:
+                    - /url: https://help.trustpilot.com/s/article/How-do-reviews-get-on-Trustpilot?language=en_US
+                    - generic [ref=f3e43]:
+                      - img [ref=f3e47]
+                      - generic [ref=f3e49]: Verified
+                - link "Experience has improved a lot Experience has improved a lot, better rewards can be expected like instant discounts. Review by customer, 6 hours ago Click to view the full review on Trustpilot" [ref=f3e50] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6a0a135d2548823a7a9c8e74?utm_medium=trustbox&utm_source=Slider
+                  - generic [ref=f3e51]:
+                    - generic [ref=f3e52]: Experience has improved a lot
+                    - generic [ref=f3e53]: Experience has improved a lot, better rewards can be expected like instant discounts.
+                    - generic [ref=f3e54]:
+                      - generic [ref=f3e55]: Review by
+                      - generic [ref=f3e56]: customer,
+                      - generic [ref=f3e57]: 6 hours ago
+                    - generic [ref=f3e58]: Click to view the full review on Trustpilot
+              - listitem [ref=f3e59]:
+                - generic [ref=f3e60]:
+                  - img "5 out of 5 star rating on Trustpilot" [ref=f3e65]
+                  - link "Verified review. Click to learn more about review types" [ref=f3e87] [cursor=pointer]:
+                    - /url: https://help.trustpilot.com/s/article/How-do-reviews-get-on-Trustpilot?language=en_US
+                    - generic [ref=f3e88]:
+                      - img [ref=f3e92]
+                      - generic [ref=f3e94]: Verified
+                - link "The experience of booking was smooth… The experience of booking was smooth and carefree Review by Rachit Mathur, 7 hours ago Click to view the full review on Trustpilot" [ref=f3e95] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6a0a08d93ed430aaf6894fc5?utm_medium=trustbox&utm_source=Slider
+                  - generic [ref=f3e96]:
+                    - generic [ref=f3e97]: The experience of booking was smooth…
+                    - generic [ref=f3e98]: The experience of booking was smooth and carefree
+                    - generic [ref=f3e99]:
+                      - generic [ref=f3e100]: Review by
+                      - generic [ref=f3e101]: Rachit Mathur,
+                      - generic [ref=f3e102]: 7 hours ago
+                    - generic [ref=f3e103]: Click to view the full review on Trustpilot
+              - listitem [ref=f3e104]:
+                - generic [ref=f3e105]:
+                  - img "5 out of 5 star rating on Trustpilot" [ref=f3e110]
+                  - link "Verified review. Click to learn more about review types" [ref=f3e132] [cursor=pointer]:
+                    - /url: https://help.trustpilot.com/s/article/How-do-reviews-get-on-Trustpilot?language=en_US
+                    - generic [ref=f3e133]:
+                      - img [ref=f3e137]
+                      - generic [ref=f3e139]: Verified
+                - link "Very good and prompt service Very co operative and prompt service Review by Surender, 9 hours ago Click to view the full review on Trustpilot" [ref=f3e140] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6a09f3940b027fe59d9a1c0e?utm_medium=trustbox&utm_source=Slider
+                  - generic [ref=f3e141]:
+                    - generic [ref=f3e142]: Very good and prompt service
+                    - generic [ref=f3e143]: Very co operative and prompt service
+                    - generic [ref=f3e144]:
+                      - generic [ref=f3e145]: Review by
+                      - generic [ref=f3e146]: Surender,
+                      - generic [ref=f3e147]: 9 hours ago
+                    - generic [ref=f3e148]: Click to view the full review on Trustpilot
+              - listitem [ref=f3e149]:
+                - generic [ref=f3e150]:
+                  - img "5 out of 5 star rating on Trustpilot" [ref=f3e155]
+                  - link "Verified review. Click to learn more about review types" [ref=f3e177] [cursor=pointer]:
+                    - /url: https://help.trustpilot.com/s/article/How-do-reviews-get-on-Trustpilot?language=en_US
+                    - generic [ref=f3e178]:
+                      - img [ref=f3e182]
+                      - generic [ref=f3e184]: Verified
+                - link "Great experience Great price. Very easy to book. Ticket instantly delivered to my email. Highly recomm... Review by Sethupathi Muthuramalingam, 10 hours ago Click to view the full review on Trustpilot" [ref=f3e185] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6a09df6aa85c04408192297b?utm_medium=trustbox&utm_source=Slider
+                  - generic [ref=f3e186]:
+                    - generic [ref=f3e187]: Great experience
+                    - generic [ref=f3e188]: Great price. Very easy to book. Ticket instantly delivered to my email. Highly recomm...
+                    - generic [ref=f3e189]:
+                      - generic [ref=f3e190]: Review by
+                      - generic [ref=f3e191]: Sethupathi Muthuramalingam,
+                      - generic [ref=f3e192]: 10 hours ago
+                    - generic [ref=f3e193]: Click to view the full review on Trustpilot
+              - listitem [ref=f3e194]:
+                - generic [ref=f3e195]:
+                  - img "5 out of 5 star rating on Trustpilot" [ref=f3e200]
+                  - link "Verified review. Click to learn more about review types" [ref=f3e222] [cursor=pointer]:
+                    - /url: https://help.trustpilot.com/s/article/How-do-reviews-get-on-Trustpilot?language=en_US
+                    - generic [ref=f3e223]:
+                      - img [ref=f3e227]
+                      - generic [ref=f3e229]: Verified
+                - link "Easy and fast booking Easy and fast booking Review by Great offfers, 11 hours ago Click to view the full review on Trustpilot" [ref=f3e230] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6a09cfeaf60c531b0ed55e11?utm_medium=trustbox&utm_source=Slider
+                  - generic [ref=f3e231]:
+                    - generic [ref=f3e232]: Easy and fast booking
+                    - generic [ref=f3e233]: Easy and fast booking
+                    - generic [ref=f3e234]:
+                      - generic [ref=f3e235]: Review by
+                      - generic [ref=f3e236]: Great offfers,
+                      - generic [ref=f3e237]: 11 hours ago
+                    - generic [ref=f3e238]: Click to view the full review on Trustpilot
+              - listitem [ref=f3e239]:
+                - generic [ref=f3e240]:
+                  - img "5 out of 5 star rating on Trustpilot" [ref=f3e245]
+                  - link "Verified review. Click to learn more about review types" [ref=f3e267] [cursor=pointer]:
+                    - /url: https://help.trustpilot.com/s/article/How-do-reviews-get-on-Trustpilot?language=en_US
+                    - generic [ref=f3e268]:
+                      - img [ref=f3e272]
+                      - generic [ref=f3e274]: Verified
+                - link "Easy steps to book tickets Easy steps to book tickets Discount in prices for senior citizen Review by customer, 11 hours ago Click to view the full review on Trustpilot" [ref=f3e275] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6a09ce96da14a6f201c0d221?utm_medium=trustbox&utm_source=Slider
+                  - generic [ref=f3e276]:
+                    - generic [ref=f3e277]: Easy steps to book tickets
+                    - generic [ref=f3e278]: Easy steps to book tickets Discount in prices for senior citizen
+                    - generic [ref=f3e279]:
+                      - generic [ref=f3e280]: Review by
+                      - generic [ref=f3e281]: customer,
+                      - generic [ref=f3e282]: 11 hours ago
+                    - generic [ref=f3e283]: Click to view the full review on Trustpilot
+              - listitem [ref=f3e284]:
+                - generic [ref=f3e285]:
+                  - img "5 out of 5 star rating on Trustpilot" [ref=f3e290]
+                  - link "Verified review. Click to learn more about review types" [ref=f3e312] [cursor=pointer]:
+                    - /url: https://help.trustpilot.com/s/article/How-do-reviews-get-on-Trustpilot?language=en_US
+                    - generic [ref=f3e313]:
+                      - img [ref=f3e317]
+                      - generic [ref=f3e319]: Verified
+                - link "ease of getting ticket booked ease of getting ticket booked Review by Balmukund Shah customer, 12 hours ago Click to view the full review on Trustpilot" [ref=f3e320] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6a09c3655d49d121e7259a40?utm_medium=trustbox&utm_source=Slider
+                  - generic [ref=f3e321]:
+                    - generic [ref=f3e322]: ease of getting ticket booked
+                    - generic [ref=f3e323]: ease of getting ticket booked
+                    - generic [ref=f3e324]:
+                      - generic [ref=f3e325]: Review by
+                      - generic [ref=f3e326]: Balmukund Shah customer,
+                      - generic [ref=f3e327]: 12 hours ago
+                    - generic [ref=f3e328]: Click to view the full review on Trustpilot
+              - listitem [ref=f3e329]:
+                - generic [ref=f3e330]:
+                  - img "5 out of 5 star rating on Trustpilot" [ref=f3e335]
+                  - link "Verified review. Click to learn more about review types" [ref=f3e357] [cursor=pointer]:
+                    - /url: https://help.trustpilot.com/s/article/How-do-reviews-get-on-Trustpilot?language=en_US
+                    - generic [ref=f3e358]:
+                      - img [ref=f3e362]
+                      - generic [ref=f3e364]: Verified
+                - link "Good booking process Good booking process Review by DAVIS VP, 15 hours ago Click to view the full review on Trustpilot" [ref=f3e365] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6a0995fb5fcbc21533846998?utm_medium=trustbox&utm_source=Slider
+                  - generic [ref=f3e366]:
+                    - generic [ref=f3e367]: Good booking process
+                    - generic [ref=f3e368]: Good booking process
+                    - generic [ref=f3e369]:
+                      - generic [ref=f3e370]: Review by
+                      - generic [ref=f3e371]: DAVIS VP,
+                      - generic [ref=f3e372]: 15 hours ago
+                    - generic [ref=f3e373]: Click to view the full review on Trustpilot
+              - listitem [ref=f3e374]:
+                - generic [ref=f3e375]:
+                  - img "5 out of 5 star rating on Trustpilot" [ref=f3e380]
+                  - link "Verified review. Click to learn more about review types" [ref=f3e402] [cursor=pointer]:
+                    - /url: https://help.trustpilot.com/s/article/How-do-reviews-get-on-Trustpilot?language=en_US
+                    - generic [ref=f3e403]:
+                      - img [ref=f3e407]
+                      - generic [ref=f3e409]: Verified
+                - link "Good customer service Good customer service Review by customer, 16 hours ago Click to view the full review on Trustpilot" [ref=f3e410] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6a0991a09546dd2668deeef8?utm_medium=trustbox&utm_source=Slider
+                  - generic [ref=f3e411]:
+                    - generic [ref=f3e412]: Good customer service
+                    - generic [ref=f3e413]: Good customer service
+                    - generic [ref=f3e414]:
+                      - generic [ref=f3e415]: Review by
+                      - generic [ref=f3e416]: customer,
+                      - generic [ref=f3e417]: 16 hours ago
+                    - generic [ref=f3e418]: Click to view the full review on Trustpilot
+              - listitem [ref=f3e419]:
+                - generic [ref=f3e420]:
+                  - img "5 out of 5 star rating on Trustpilot" [ref=f3e425]
+                  - link "Verified review. Click to learn more about review types" [ref=f3e447] [cursor=pointer]:
+                    - /url: https://help.trustpilot.com/s/article/How-do-reviews-get-on-Trustpilot?language=en_US
+                    - generic [ref=f3e448]:
+                      - img [ref=f3e452]
+                      - generic [ref=f3e454]: Verified
+                - link "Very easy to book flight ticket Very easy to book flight ticket Review by customer, 21 hours ago Click to view the full review on Trustpilot" [ref=f3e455] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6a094844c1537b47201cd700?utm_medium=trustbox&utm_source=Slider
+                  - generic [ref=f3e456]:
+                    - generic [ref=f3e457]: Very easy to book flight ticket
+                    - generic [ref=f3e458]: Very easy to book flight ticket
+                    - generic [ref=f3e459]:
+                      - generic [ref=f3e460]: Review by
+                      - generic [ref=f3e461]: customer,
+                      - generic [ref=f3e462]: 21 hours ago
+                    - generic [ref=f3e463]: Click to view the full review on Trustpilot
+              - listitem [ref=f3e464]:
+                - generic [ref=f3e465]:
+                  - img "5 out of 5 star rating on Trustpilot" [ref=f3e470]
+                  - link "Verified review. Click to learn more about review types" [ref=f3e492] [cursor=pointer]:
+                    - /url: https://help.trustpilot.com/s/article/How-do-reviews-get-on-Trustpilot?language=en_US
+                    - generic [ref=f3e493]:
+                      - img [ref=f3e497]
+                      - generic [ref=f3e499]: Verified
+                - link "Easy to boom and offers Easy to boom and offers Review by customer, 21 hours ago Click to view the full review on Trustpilot" [ref=f3e500] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6a0941a3a492c119ae7b4c8b?utm_medium=trustbox&utm_source=Slider
+                  - generic [ref=f3e501]:
+                    - generic [ref=f3e502]: Easy to boom and offers
+                    - generic [ref=f3e503]: Easy to boom and offers
+                    - generic [ref=f3e504]:
+                      - generic [ref=f3e505]: Review by
+                      - generic [ref=f3e506]: customer,
+                      - generic [ref=f3e507]: 21 hours ago
+                    - generic [ref=f3e508]: Click to view the full review on Trustpilot
+              - listitem [ref=f3e509]:
+                - generic [ref=f3e510]:
+                  - img "5 out of 5 star rating on Trustpilot" [ref=f3e515]
+                  - link "Verified review. Click to learn more about review types" [ref=f3e537] [cursor=pointer]:
+                    - /url: https://help.trustpilot.com/s/article/How-do-reviews-get-on-Trustpilot?language=en_US
+                    - generic [ref=f3e538]:
+                      - img [ref=f3e542]
+                      - generic [ref=f3e544]: Verified
+                - link "Good incentives and honest pricing plus… Good incentives and honest pricing plus good site for navigation Review by Batiyo, 22 hours ago Click to view the full review on Trustpilot" [ref=f3e545] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6a09374b1e57dfb914e3ec82?utm_medium=trustbox&utm_source=Slider
+                  - generic [ref=f3e546]:
+                    - generic [ref=f3e547]: Good incentives and honest pricing plus…
+                    - generic [ref=f3e548]: Good incentives and honest pricing plus good site for navigation
+                    - generic [ref=f3e549]:
+                      - generic [ref=f3e550]: Review by
+                      - generic [ref=f3e551]: Batiyo,
+                      - generic [ref=f3e552]: 22 hours ago
+                    - generic [ref=f3e553]: Click to view the full review on Trustpilot
+              - listitem [ref=f3e554]:
+                - generic [ref=f3e555]:
+                  - img "5 out of 5 star rating on Trustpilot" [ref=f3e560]
+                  - link "Verified review. Click to learn more about review types" [ref=f3e582] [cursor=pointer]:
+                    - /url: https://help.trustpilot.com/s/article/How-do-reviews-get-on-Trustpilot?language=en_US
+                    - generic [ref=f3e583]:
+                      - img [ref=f3e587]
+                      - generic [ref=f3e589]: Verified
+                - link "Nice🙏🏼experience Nice🙏🏼experience Review by customer, 1 day ago Click to view the full review on Trustpilot" [ref=f3e590] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6a090a12ff3d994064cebda5?utm_medium=trustbox&utm_source=Slider
+                  - generic [ref=f3e591]:
+                    - generic [ref=f3e592]: Nice🙏🏼experience
+                    - generic [ref=f3e593]: Nice🙏🏼experience
+                    - generic [ref=f3e594]:
+                      - generic [ref=f3e595]: Review by
+                      - generic [ref=f3e596]: customer,
+                      - generic [ref=f3e597]: 1 day ago
+                    - generic [ref=f3e598]: Click to view the full review on Trustpilot
+              - listitem [ref=f3e599]:
+                - generic [ref=f3e600]:
+                  - img "5 out of 5 star rating on Trustpilot" [ref=f3e605]
+                  - link "Verified review. Click to learn more about review types" [ref=f3e627] [cursor=pointer]:
+                    - /url: https://help.trustpilot.com/s/article/How-do-reviews-get-on-Trustpilot?language=en_US
+                    - generic [ref=f3e628]:
+                      - img [ref=f3e632]
+                      - generic [ref=f3e634]: Verified
+                - link "very good experience very good experience, its been like this in the past too Review by customer, 1 day ago Click to view the full review on Trustpilot" [ref=f3e635] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6a08be314745031c1faf72e6?utm_medium=trustbox&utm_source=Slider
+                  - generic [ref=f3e636]:
+                    - generic [ref=f3e637]: very good experience
+                    - generic [ref=f3e638]: very good experience, its been like this in the past too
+                    - generic [ref=f3e639]:
+                      - generic [ref=f3e640]: Review by
+                      - generic [ref=f3e641]: customer,
+                      - generic [ref=f3e642]: 1 day ago
+                    - generic [ref=f3e643]: Click to view the full review on Trustpilot
+              - listitem [ref=f3e644]:
+                - generic [ref=f3e645]:
+                  - img "5 out of 5 star rating on Trustpilot" [ref=f3e650]
+                  - link "Verified review. Click to learn more about review types" [ref=f3e672] [cursor=pointer]:
+                    - /url: https://help.trustpilot.com/s/article/How-do-reviews-get-on-Trustpilot?language=en_US
+                    - generic [ref=f3e673]:
+                      - img [ref=f3e677]
+                      - generic [ref=f3e679]: Verified
+                - link "Best site to book air tickets Best site to book air tickets. Got the lowest fares. Review by Burhan Salar, 1 day ago Click to view the full review on Trustpilot" [ref=f3e680] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6a08a6603ea8c3e15122b45f?utm_medium=trustbox&utm_source=Slider
+                  - generic [ref=f3e681]:
+                    - generic [ref=f3e682]: Best site to book air tickets
+                    - generic [ref=f3e683]: Best site to book air tickets. Got the lowest fares.
+                    - generic [ref=f3e684]:
+                      - generic [ref=f3e685]: Review by
+                      - generic [ref=f3e686]: Burhan Salar,
+                      - generic [ref=f3e687]: 1 day ago
+                    - generic [ref=f3e688]: Click to view the full review on Trustpilot
+        - link "Trustpilot reviews. Rated 3.8 out of 5 based on 21,545 reviews on Trustpilot. Click to view the company’s Trustpilot profile." [ref=f3e690] [cursor=pointer]:
+          - /url: https://www.trustpilot.com/review/easemytrip.com?utm_medium=trustbox&utm_source=Slider
+          - generic [ref=f3e691]:
+            - generic [ref=f3e692]:
+              - text: Rated
+              - strong [ref=f3e693]: "3.8"
+              - text: / 5 based on
+              - strong [ref=f3e694]: 21,545 reviews
+              - text: .
+            - generic [ref=f3e695]:
+              - generic [ref=f3e696]: Showing our 5 star reviews
+              - text: .
+          - img "Trustpilot" [ref=f3e700]
+  - generic [ref=e850]:
+    - generic [ref=e852]: Search Flights, Hotels, Bus and Holiday Packages
+    - generic [ref=e853]: EaseMyTrip is one of the largest online travel platforms in India, and a trusted name in the Indian travel industry. With our "EaseMy Travel" approach, we offer end-to-end travel solutions including flight bookings, hotels, buses, trains, cabs, and holiday packages, along with value-added services.
+    - generic [ref=e854]: We understand that planning a trip can be overwhelming, so we have simplified the process to make it easy for you to find the perfect travel deals that suit your needs. Our website is user-friendly and provides a wide range of options to choose from. Whether you're planning a family vacation, a solo adventure, or a business trip, we have you covered with our comprehensive travel packages. From flights to hotels, car rentals to holiday packages, we offer everything you need to make your trip a success.
+    - generic [ref=e855]: We believe in transparency and honesty in all our dealings. We do not charge any hidden fees, and our prices are always competitive. With EaseMyTrip, you can be assured of getting the best travel deals in the market. If you're looking for a hassle-free and affordable way to plan your next trip, look no further than EaseMyTrip. We promise to make your travel experience a memorable one.
+  - generic [ref=e856]:
+    - generic [ref=e859]:
+      - generic [ref=e860]:
+        - list [ref=e862]:
+          - listitem [ref=e863] [cursor=pointer]: OUR OFFERINGS
+          - listitem [ref=e864] [cursor=pointer]: QUICK LINKS
+          - listitem [ref=e865] [cursor=pointer]: POPULAR DESTINATION
+          - listitem [ref=e866] [cursor=pointer]: INTERNATIONAL DESTINATION
+          - listitem [ref=e867] [cursor=pointer]: POPULAR AIRLINE
+          - listitem [ref=e868] [cursor=pointer]: CONNECT WITH US
+          - listitem [ref=e869] [cursor=pointer]: OFFERS
+          - listitem [ref=e870] [cursor=pointer]: EMT INSIGHTS
+          - listitem [ref=e871] [cursor=pointer]: MEDIA
+          - link "INVESTOR RELATIONS" [ref=e872] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/investor-relations.html
+          - link "CURRENT OPENINGS" [ref=e873] [cursor=pointer]:
+            - /url: https://www.easemytrip.com/career.html
+        - generic [ref=e875]:
+          - paragraph [ref=e876]: Make your travel easy with a wide range of products and services.
+          - list [ref=e878]:
+            - listitem [ref=e879]:
+              - link "Flights" [ref=e880] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/flights/
+            - listitem [ref=e881]:
+              - link "Hotels" [ref=e882] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/hotels/
+            - listitem [ref=e883]:
+              - link "Trains" [ref=e884] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/railways/
+            - listitem [ref=e885]:
+              - link "Holidays" [ref=e886] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/holidays/
+            - listitem [ref=e887]:
+              - link "Bus" [ref=e888] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/bus/
+            - listitem [ref=e889]:
+              - link "Flight Status" [ref=e890] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/flights/flight-status/
+            - listitem [ref=e891]:
+              - link "Cabs" [ref=e892] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/cabs/
+            - listitem [ref=e893]:
+              - link "Airlines" [ref=e894] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/directory/airlines.html
+            - listitem [ref=e895]:
+              - link "Airports" [ref=e896] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/directory/airports-in-india.html
+            - listitem [ref=e897]:
+              - link "Travel Guides" [ref=e898] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/travel-guides.html
+            - listitem [ref=e899]:
+              - link "Check PNR Status" [ref=e900] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/railways/pnr-status/
+            - listitem [ref=e901]:
+              - link "EMT PRO" [ref=e902] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/emtpro
+            - listitem [ref=e903]:
+              - link "Activities" [ref=e904] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/activities/
+            - listitem [ref=e905]:
+              - link "Travel Updates" [ref=e906] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/travel-updates.html
+            - listitem [ref=e907]:
+              - link "Corporate Travel" [ref=e908] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/corporate
+            - listitem [ref=e909]:
+              - link "Blog" [ref=e910] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/blog
+            - listitem [ref=e911]:
+              - link "Flight Check-in" [ref=e912] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/flights/web-check-in/
+            - listitem [ref=e913]:
+              - link "VIP Cabs" [ref=e914] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/bookvipcabs.html
+            - listitem [ref=e915]:
+              - link "Refer & Earn" [ref=e916] [cursor=pointer]:
+                - /url: https://www.easemytrip.com/refer
+                - text: Refer & Earn
+      - generic [ref=e918]:
+        - generic [ref=e919]:
+          - img "EaseMyTrip Logo" [ref=e921]
+          - paragraph [ref=e923]: EaseMyTrip offers 'End to End' travel solutions including air tickets for more than 400 international and domestic airlines, hotel bookings for nearly 1 million hotels in India and abroad, cab booking with 4000+ cab operators, bus tickets with 2000+ bus operators, and railway tickets in India for all major cities.
+        - generic [ref=e924]:
+          - generic [ref=e925]: Download EaseMyTrip App
+          - generic [ref=e927]:
+            - link "Google Play" [ref=e929] [cursor=pointer]:
+              - /url: //play.google.com/store/apps/details?id=com.easemytrip.android
+              - img "Google Play" [ref=e930]
+            - link "App Store" [ref=e932] [cursor=pointer]:
+              - /url: https://itunes.apple.com/in/app/easemytrip-flight-booking/id1053030595?mt=8
+              - img "App Store" [ref=e933]
+        - generic [ref=e934]:
+          - generic [ref=e935]: SCAN QR CODE
+          - img "Scan QR" [ref=e939]
+    - generic [ref=e940]:
+      - generic [ref=e941]: Copyright © 2026 EaseMyTrip
+      - img "IATA Code" [ref=e943]
+  - generic [ref=e944]:
+    - generic [ref=e945] [cursor=pointer]: ×
+    - link "most trusted brand" [ref=e946] [cursor=pointer]:
+      - /url: /achievements/index.html
+      - img "most trusted brand" [ref=e947]
+```
+
+# Test source
+
+```ts
+  1  | import { Page } from '@playwright/test';
+  2  | 
+  3  | /**
+  4  |  * BasePage
+  5  |  * All Page Object classes extend this. Provides common helpers
+  6  |  * (navigate, waitForPageLoad) and holds the `page` reference.
+  7  |  */
+  8  | export class BasePage {
+  9  |   protected page: Page;
+  10 | 
+  11 |   constructor(page: Page) {
+  12 |     this.page = page;
+  13 |   }
+  14 | 
+  15 |   async navigate(path: string = ''): Promise<void> {
+> 16 |     await this.page.goto(path);
+     |                     ^ Error: page.goto: Test timeout of 30000ms exceeded.
+  17 |   }
+  18 | 
+  19 |   async waitForPageLoad(): Promise<void> {
+  20 |     await this.page.waitForLoadState('domcontentloaded');
+  21 |   }
+  22 | 
+  23 |   async getTitle(): Promise<string> {
+  24 |     return this.page.title();
+  25 |   }
+  26 | }
+  27 | 
+```
